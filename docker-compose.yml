@@ -1,0 +1,45 @@
+# PoC LOCAL con datos ficticios. Los puertos se publican solo en 127.0.0.1.
+# Tres copias de la misma API; solo cambia AUTHZ_MODE:
+#   8001 = none (VULNERABLE a propósito), 8002 = rbac, 8003 = hybrid (segura).
+x-api: &api
+  build: ./api
+  depends_on:
+    db: { condition: service_healthy }
+    opa: { condition: service_started }
+  volumes:
+    - ./logs:/logs
+    - ./db:/db:ro
+  environment: &env
+    DATABASE_URL: postgresql://poc:poc@db:5432/poc
+    OPA_URL: http://opa:8181/v1/data/authz/decision
+    ALLOW_RESET: "1"
+
+services:
+  db:
+    image: postgres:17.12-alpine
+    environment: { POSTGRES_USER: poc, POSTGRES_PASSWORD: poc, POSTGRES_DB: poc }
+    volumes: ["./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "poc"]
+      interval: 2s
+      retries: 20
+
+  opa:
+    image: openpolicyagent/opa:1.23.2
+    command: ["run", "--server", "--addr=0.0.0.0:8181", "/policy"]
+    volumes: ["./opa:/policy:ro"]
+
+  api-none:
+    <<: *api
+    environment: { <<: *env, AUTHZ_MODE: none, LOG_FILE: /logs/none.jsonl }
+    ports: ["127.0.0.1:8001:8000"]
+
+  api-rbac:
+    <<: *api
+    environment: { <<: *env, AUTHZ_MODE: rbac, LOG_FILE: /logs/rbac.jsonl }
+    ports: ["127.0.0.1:8002:8000"]
+
+  api-hybrid:
+    <<: *api
+    environment: { <<: *env, AUTHZ_MODE: hybrid, LOG_FILE: /logs/hybrid.jsonl }
+    ports: ["127.0.0.1:8003:8000"]
