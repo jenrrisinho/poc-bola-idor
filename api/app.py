@@ -21,7 +21,8 @@ import psycopg
 from cryptography.hazmat.primitives.asymmetric import rsa
 from fastapi import Body, FastAPI, Header, HTTPException, Request
 from fastapi.encoders import jsonable_encoder
-from fastapi.responses import JSONResponse
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse, JSONResponse
 from psycopg import sql
 from psycopg.rows import dict_row
 from pydantic import BaseModel
@@ -62,6 +63,11 @@ SQL_RECURSO = {
 }
 
 app = FastAPI(title=f"PoC BOLA/IDOR (modo {MODE})")
+# CORS solo para el frontend de demostración: la página de un puerto compara los tres.
+# Lista explícita de orígenes locales (nunca "*").
+ORIGENES_DEMO = [f"http://{h}:{p}" for h in ("localhost", "127.0.0.1") for p in (8001, 8002, 8003)]
+app.add_middleware(CORSMiddleware, allow_origins=ORIGENES_DEMO, allow_methods=["GET", "POST", "PATCH", "DELETE"],
+                   allow_headers=["Authorization", "Content-Type"])
 _log_lock = threading.Lock()
 
 
@@ -118,6 +124,12 @@ def decidir(usuario: dict, roles: list, accion: str, recurso: dict | None, ticke
 class Credenciales(BaseModel):
     sub: str
     password: str
+
+
+@app.get("/", include_in_schema=False)
+def inicio():
+    """Frontend de demostración Break & Repair (HTML y JS plano)."""
+    return FileResponse(Path(__file__).parent / "static" / "index.html")
 
 
 @app.post("/login")

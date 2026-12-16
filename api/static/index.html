@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>PoC BOLA/IDOR: Break &amp; Repair</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0 auto; max-width: 1100px; padding: 16px; color: #222; }
+  h1 { font-size: 1.4em; margin: 0 0 8px; }
+  h2 { font-size: 1.1em; margin: 0 0 8px; }
+  section { border: 1px solid #ccc; border-radius: 6px; padding: 12px; margin-bottom: 12px; }
+  button { margin: 2px; padding: 4px 10px; cursor: pointer; }
+  pre { background: #f5f5f5; padding: 8px; overflow: auto; max-height: 260px; margin: 4px 0; font-size: 0.85em; }
+  table { border-collapse: collapse; }
+  td, th { border: 1px solid #ccc; padding: 3px 8px; text-align: center; }
+  #banner { background: #b00020; color: #fff; padding: 10px; font-weight: bold; border-radius: 6px; margin-bottom: 12px; }
+  .verde { background: #d7f5dd; color: #0a5c1b; }
+  .rojo { background: #fbdada; color: #8a0010; }
+  .fila { display: flex; gap: 12px; }
+  .fila > div { flex: 1; min-width: 0; }
+  .codigo { font-weight: bold; padding: 2px 8px; border-radius: 4px; display: inline-block; }
+  .nota { color: #555; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>PoC BOLA/IDOR: Break &amp; Repair</h1>
+<div id="banner" hidden>Versión vulnerable a propósito, solo para 127.0.0.1, datos ficticios</div>
+<p>Modo activo: <b id="modo">?</b> <span class="nota" id="modoNota"></span></p>
+
+<section>
+  <h2>1. Sesión</h2>
+  <select id="usuario">
+    <option>ana</option><option>beto</option><option>carla</option>
+    <option>diego</option><option>elena</option><option>fabio</option>
+  </select>
+  <button onclick="iniciarSesion()">Iniciar sesión (contraseña demo)</button>
+  <button onclick="reiniciarDatos()">Reiniciar datos</button>
+  <span id="estadoSesion" class="nota"></span>
+  <h2 style="margin-top:10px">Mis recursos (GET /me)</h2>
+  <pre id="misRecursos">Inicia sesión para verlos.</pre>
+</section>
+
+<section>
+  <h2>2. Solicitud a un recurso (en este puerto)</h2>
+  <select id="metodo"><option>GET</option><option>PATCH</option><option>DELETE</option></select>
+  /<select id="coleccion"><option>documentos</option><option>cuentas</option><option>movimientos</option></select>/
+  <input id="rid" type="number" value="1" min="1" style="width:5em">
+  Cuerpo (PATCH): <input id="cuerpo" value='{"titulo": "modificado", "alias": "modificado"}' style="width:22em">
+  <button onclick="enviarAqui()">Enviar</button>
+  <div id="resultadoAqui"></div>
+</section>
+
+<section>
+  <h2>3. Comparar las tres versiones</h2>
+  <p class="nota">Envía la solicitud del panel 2, con el usuario elegido, a 8001 (none), 8002 (rbac) y 8003 (hybrid).
+    Las tres usan la misma base de datos: antes de cada PATCH o DELETE se reinician los datos para que todas partan igual.</p>
+  <button onclick="comparar()">Comparar</button>
+  <div class="fila" id="comparacion"></div>
+</section>
+
+<section>
+  <h2>4. Escenarios rápidos</h2>
+  <div id="escenarios"></div>
+  <p id="explicacion" class="nota"></p>
+  <div id="enumeracion"></div>
+</section>
+
+<script>
+// Los tres modos de la misma API, cada uno en su puerto (docker-compose.yml).
+const PUERTOS = { none: 8001, rbac: 8002, hybrid: 8003 };
+const HOST = location.protocol + "//" + location.hostname;  // localhost o 127.0.0.1
+
+let token = null;    // JWT de este puerto: solo en memoria (no en localStorage)
+const tokens = {};   // JWT de cada puerto para la comparación: cada API firma con su propia clave
+
+// Utilidad: crea un elemento con texto. Se usa textContent (nunca innerHTML) para no ejecutar
+// nada que venga en las respuestas.
+function el(etiqueta, texto, clase) {
+  const e = document.createElement(etiqueta);
+  if (texto !== undefined) e.textContent = texto;
+  if (clase) e.className = clase;
+  return e;
+}
+
+// Muestra el modo y el banner de advertencia si es la versión vulnerable.
+function mostrarModo(modo, nota) {
+  document.getElementById("modo").textContent = modo;
+  document.getElementById("modoNota").textContent = nota;
+  document.getElementById("banner").hidden = modo !== "none";
+}
+
+// Al cargar: el modo se deduce del puerto hasta que el servidor lo confirme al iniciar sesión.
+const modoPorPuerto = Object.keys(PUERTOS).find(m => String(PUERTOS[m]) === location.port);
+mostrarModo(modoPorPuerto || "?", "(según el puerto)");
+
+// POST /login en la API de la base indicada; devuelve {token, modo}.
+async function login(base, usuario) {
+  const r = await fetch(base + "/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ sub: usuario, password: "demo" }),
+  });
+  if (!r.ok) throw new Error("login falló: HTTP " + r.status);
+  return r.json();
+}
+
+async function iniciarSesion() {
+  const usuario = document.getElementById("usuario").value;
+  try {
+    const datos = await login(location.origin, usuario);
+    token = datos.token;
+    mostrarModo(datos.modo, "(confirmado por el servidor)");
+    document.getElementById("estadoSesion").textContent = "Sesión de " + usuario;
+    const r = await fetch("/me", { headers: { Authorization: "Bearer " + token } });
+    document.getElementById("misRecursos").textContent = JSON.stringify(await r.json(), null, 2);
+  } catch (e) {
+    document.getElementById("estadoSesion").textContent = e.message;
+  }
+}
+
+async function reiniciarDatos() {
+  const r = await fetch("/reset", { method: "POST" });
+  document.getElementById("estadoSesion").textContent = "Reiniciar datos: HTTP " + r.status;
+}
+
+// Lee el panel 2 y arma la solicitud.
+function leerFormulario() {
+  return {
+    metodo: document.getElementById("metodo").value,
+    ruta: "/" + document.getElementById("coleccion").value + "/" + document.getElementById("rid").value,
+    cuerpo: document.getElementById("cuerpo").value,
+  };
+}
+
+// Envía la solicitud y devuelve {codigo, texto}.
+async function enviar(base, jwt, s) {
+  const opciones = { method: s.metodo, headers: { Authorization: "Bearer " + jwt } };
+  if (s.metodo === "PATCH") {
+    opciones.headers["Content-Type"] = "application/json";
+    opciones.body = s.cuerpo;
+  }
+  const r = await fetch(base + s.ruta, opciones);
+  const texto = await r.text();
+  let bonito = texto;
+  try { bonito = JSON.stringify(JSON.parse(texto), null, 2); } catch (e) { /* no era JSON */ }
+  return { codigo: r.status, texto: bonito };
+}
+
+// Dibuja un resultado: verde si la API lo permitió (2xx), rojo si lo denegó.
+function dibujarResultado(contenedor, titulo, s, res) {
+  const caja = el("div");
+  caja.append(el("b", titulo), el("div", s.metodo + " " + s.ruta, "nota"));
+  const ok = res.codigo >= 200 && res.codigo < 300;
+  caja.append(el("span", "HTTP " + res.codigo + (ok ? " permitido" : " denegado"), "codigo " + (ok ? "verde" : "rojo")));
+  caja.append(el("pre", res.texto));
+  contenedor.append(caja);
+}
+
+async function enviarAqui() {
+  const salida = document.getElementById("resultadoAqui");
+  salida.replaceChildren();
+  if (!token) { salida.textContent = "Primero inicia sesión."; return; }
+  const s = leerFormulario();
+  dibujarResultado(salida, "Respuesta de este puerto", s, await enviar(location.origin, token, s));
+}
+
+// Misma solicitud a los tres puertos, uno tras otro.
+async function comparar() {
+  const usuario = document.getElementById("usuario").value;
+  const s = leerFormulario();
+  const salida = document.getElementById("comparacion");
+  salida.replaceChildren();
+  for (const modo of Object.keys(PUERTOS)) {
+    const base = HOST + ":" + PUERTOS[modo];
+    const columna = el("div");
+    salida.append(columna);
+    try {
+      if (s.metodo !== "GET") await fetch(base + "/reset", { method: "POST" });
+      const clave = base + "|" + usuario;
+      if (!tokens[clave]) tokens[clave] = (await login(base, usuario)).token;
+      const titulo = modo + " (" + PUERTOS[modo] + ")" + (modo === "none" ? ": vulnerable" : "");
+      dibujarResultado(columna, titulo + ", usuario " + usuario, s, await enviar(base, tokens[clave], s));
+    } catch (e) {
+      columna.append(el("b", modo), el("pre", "Sin respuesta: " + e.message));
+    }
+  }
+}
+
+// Escenarios para el video: [botón, usuario, método, colección, id, explicación].
+const ESCENARIOS = [
+  ["BOLA: diego lee el documento 1 de ana", "diego", "GET", "documentos", 1,
+    "Diego (org sur) pide el documento de Ana (org norte). none y rbac lo entregan; hybrid responde 404 (no es dueño; P6)."],
+  ["beto borra el documento 1", "beto", "DELETE", "documentos", 1,
+    "Beto es cliente: RBAC le permite eliminar documentos, pero no es el dueño. Solo hybrid lo bloquea (P1/P2)."],
+  ["elena con ticket de otra org", "elena", "GET", "documentos", 2,
+    "Elena (soporte, sur) tiene un ticket abierto sobre el documento 2 (norte). hybrid deniega por P6 (otra organización)."],
+  ["fabio suspendido", "fabio", "GET", "documentos", 6,
+    "Fabio es dueño del documento 6, pero está suspendido: hybrid responde 403 por P4 (la denegación prevalece)."],
+  ["ana modifica el documento cerrado 4", "ana", "PATCH", "documentos", 4,
+    "Ana es dueña, pero el documento está cerrado: hybrid responde 403 por P5."],
+];
+
+// Carga el escenario en los paneles 1 y 2 y lanza la comparación.
+async function escenario(e) {
+  document.getElementById("usuario").value = e[1];
+  document.getElementById("metodo").value = e[2];
+  document.getElementById("coleccion").value = e[3];
+  document.getElementById("rid").value = e[4];
+  document.getElementById("explicacion").textContent = e[5];
+  document.getElementById("enumeracion").replaceChildren();
+  await comparar();
+}
+
+// Enumeración: el usuario elegido pide los ids 1 a 10 de la colección en los tres puertos.
+async function enumerar() {
+  const usuario = document.getElementById("usuario").value;
+  const coleccion = document.getElementById("coleccion").value;
+  document.getElementById("explicacion").textContent = "Enumeración: " + usuario + " recorre " + coleccion +
+    " 1 a 10 con GET. Verde = el servidor entregó el objeto.";
+  const tabla = el("table");
+  const cabecera = el("tr");
+  cabecera.append(el("th", "id"));
+  for (const modo of Object.keys(PUERTOS)) cabecera.append(el("th", modo + " (" + PUERTOS[modo] + ")"));
+  tabla.append(cabecera);
+  const salida = document.getElementById("enumeracion");
+  salida.replaceChildren(tabla);
+  for (let id = 1; id <= 10; id++) {
+    const fila = el("tr");
+    fila.append(el("td", String(id)));
+    for (const modo of Object.keys(PUERTOS)) {
+      const base = HOST + ":" + PUERTOS[modo];
+      const clave = base + "|" + usuario;
+      if (!tokens[clave]) tokens[clave] = (await login(base, usuario)).token;
+      const res = await enviar(base, tokens[clave], { metodo: "GET", ruta: "/" + coleccion + "/" + id });
+      fila.append(el("td", String(res.codigo), res.codigo === 200 ? "verde" : "rojo"));
+    }
+    tabla.append(fila);
+  }
+}
+
+// Crea los botones de escenarios.
+const zona = document.getElementById("escenarios");
+for (const e of ESCENARIOS) {
+  const b = el("button", e[0]);
+  b.onclick = () => escenario(e);
+  zona.append(b);
+}
+const bEnum = el("button", "Enumeración de ids 1 a 10 (usuario y colección elegidos)");
+bEnum.onclick = enumerar;
+zona.append(bEnum);
+</script>
+</body>
+</html>

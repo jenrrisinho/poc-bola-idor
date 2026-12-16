@@ -38,4 +38,15 @@ curl -s localhost:8003/documentos/2 -H "Authorization: Bearer <token>"   # docum
 
 `POST /reset` restaura los datos ficticios.
 
-*En construcción: frontend, generador de solicitudes y resultados experimentales.*
+## Frontend (demo Break & Repair)
+
+Abre http://localhost:8001, http://localhost:8002 o http://localhost:8003 en el navegador (también con 127.0.0.1). La API sirve una sola página, `api/static/index.html` (HTML y JS plano, sin frameworks ni compilación):
+
+1. **Sesión**: elegir usuario, iniciar sesión (`POST /login`; el JWT queda solo en memoria) y ver "Mis recursos" (`GET /me`). En el modo `none` aparece un banner rojo de versión vulnerable.
+2. **Solicitud**: GET, PATCH o DELETE a `/{coleccion}/{id}` en ese puerto; verde = permitido (2xx), rojo = denegado.
+3. **Comparar las tres versiones**: la misma solicitud a 8001, 8002 y 8003 lado a lado. Comparten la base de datos, así que antes de cada PATCH o DELETE se llama a `/reset`.
+4. **Escenarios rápidos**: BOLA de diego (P6), beto borra el documento 1 (P1), elena con ticket de otra org (P6), fabio suspendido (P4), ana y el documento cerrado 4 (P5) y enumeración de ids 1 a 10.
+
+Para comparar puertos la API habilita CORS solo para `http://localhost:800x` y `http://127.0.0.1:800x` (lista explícita en `app.py`, nunca `*`).
+
+*En construcción: generador de solicitudes y resultados experimentales.*
