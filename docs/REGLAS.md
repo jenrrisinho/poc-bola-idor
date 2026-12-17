@@ -1,6 +1,6 @@
 # Reglas de negocio y contrato común
 
-Fuente única para los dos: Carlos escribe el Rego desde aquí, y Anderson escribe Π\* (resultados esperados) desde aquí, sin ver el Rego. Si algo no está claro, se aclara **en este archivo** antes de programarlo. Versión 1, 16/12/2026.
+Fuente única de las reglas de negocio. La política Rego (Carlos) y la referencia Π\* (Anderson) se escribieron por separado a partir de este archivo; Π\* no consultó el Rego. Versión 1, 16/12/2026.
 
 ## 1. Datos (todos ficticios)
 

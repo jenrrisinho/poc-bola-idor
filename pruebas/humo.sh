@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Prueba rápida: mismo caso en los tres modos. NO es la medición final (esa usa Π* de Anderson).
+# Prueba rápida: mismo caso en los tres modos. NO es la medición final (esa usa la referencia Π* independiente, ver VALIDACION.md).
 # Uso: bash pruebas/humo.sh   (con docker compose levantado)
 declare -A PUERTO=([none]=8001 [rbac]=8002 [hybrid]=8003)
 token() { curl -s -X POST "localhost:$1/login" -H 'Content-Type: application/json' \
