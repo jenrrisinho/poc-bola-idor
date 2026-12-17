@@ -1,0 +1,9 @@
+n=2000 por modo, calentamiento=200, semilla=2026
+Latencia del cliente en ms (percentiles con statistics.quantiles, método inclusive)
+modo        n  n_200   media     P50     P95     P99
+none     2000   2000   18.24   17.00   19.31   20.80
+rbac     2000   2000   17.78   16.99   19.16   20.47
+hybrid   2000   2000   26.79   25.25   28.54   52.68
+ΔT (P95 rbac − P95 none)   = -0.15 ms
+ΔT (P95 hybrid − P95 none) = 9.23 ms
+ΔT (P95 hybrid − P95 rbac) = 9.38 ms

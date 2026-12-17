@@ -1,0 +1,66 @@
+== 1. Inspección estática de app.routes ==
+  /openapi.json                GET,HEAD               endpoint=openapi                
+  /docs                        GET,HEAD               endpoint=swagger_ui_html        
+  /docs/oauth2-redirect        GET,HEAD               endpoint=swagger_ui_redirect    
+  /redoc                       GET,HEAD               endpoint=redoc_html             
+  /                            GET                    endpoint=inicio                 
+  /login                       POST                   endpoint=login                  
+  /me                          GET                    endpoint=me                     
+  /reset                       POST                   endpoint=reset                  
+  /{coleccion}/{rid}           DELETE,GET,PATCH       endpoint=recurso                CON ID
+
+El PEP (recurso) llama a validar_token y a decidir: True
+Ruta con id /{coleccion}/{rid} -> endpoint = PEP
+
+Pares método-endpoint con id: 6; por el PEP: 6
+Cauth estática = 6/6 = 100%
+No expuestos (la acción no existe para el tipo; responden 405 antes de leer datos): DELETE /cuentas/1, DELETE /movimientos/1, PATCH /movimientos/1
+
+== 2. Prueba dinámica: sin token y con token basura deben dar 401 ==
+  none   DELETE /documentos/1    sin token    -> 401 ok
+  none   DELETE /documentos/1    token basura -> 401 ok
+  none   GET    /documentos/1    sin token    -> 401 ok
+  none   GET    /documentos/1    token basura -> 401 ok
+  none   PATCH  /documentos/1    sin token    -> 401 ok
+  none   PATCH  /documentos/1    token basura -> 401 ok
+  none   GET    /cuentas/1       sin token    -> 401 ok
+  none   GET    /cuentas/1       token basura -> 401 ok
+  none   PATCH  /cuentas/1       sin token    -> 401 ok
+  none   PATCH  /cuentas/1       token basura -> 401 ok
+  none   GET    /movimientos/1   sin token    -> 401 ok
+  none   GET    /movimientos/1   token basura -> 401 ok
+  none   DELETE /cuentas/1       sin token    -> 405 (no expuesto)
+  none   DELETE /movimientos/1   sin token    -> 405 (no expuesto)
+  none   PATCH  /movimientos/1   sin token    -> 405 (no expuesto)
+  rbac   DELETE /documentos/1    sin token    -> 401 ok
+  rbac   DELETE /documentos/1    token basura -> 401 ok
+  rbac   GET    /documentos/1    sin token    -> 401 ok
+  rbac   GET    /documentos/1    token basura -> 401 ok
+  rbac   PATCH  /documentos/1    sin token    -> 401 ok
+  rbac   PATCH  /documentos/1    token basura -> 401 ok
+  rbac   GET    /cuentas/1       sin token    -> 401 ok
+  rbac   GET    /cuentas/1       token basura -> 401 ok
+  rbac   PATCH  /cuentas/1       sin token    -> 401 ok
+  rbac   PATCH  /cuentas/1       token basura -> 401 ok
+  rbac   GET    /movimientos/1   sin token    -> 401 ok
+  rbac   GET    /movimientos/1   token basura -> 401 ok
+  rbac   DELETE /cuentas/1       sin token    -> 405 (no expuesto)
+  rbac   DELETE /movimientos/1   sin token    -> 405 (no expuesto)
+  rbac   PATCH  /movimientos/1   sin token    -> 405 (no expuesto)
+  hybrid DELETE /documentos/1    sin token    -> 401 ok
+  hybrid DELETE /documentos/1    token basura -> 401 ok
+  hybrid GET    /documentos/1    sin token    -> 401 ok
+  hybrid GET    /documentos/1    token basura -> 401 ok
+  hybrid PATCH  /documentos/1    sin token    -> 401 ok
+  hybrid PATCH  /documentos/1    token basura -> 401 ok
+  hybrid GET    /cuentas/1       sin token    -> 401 ok
+  hybrid GET    /cuentas/1       token basura -> 401 ok
+  hybrid PATCH  /cuentas/1       sin token    -> 401 ok
+  hybrid PATCH  /cuentas/1       token basura -> 401 ok
+  hybrid GET    /movimientos/1   sin token    -> 401 ok
+  hybrid GET    /movimientos/1   token basura -> 401 ok
+  hybrid DELETE /cuentas/1       sin token    -> 405 (no expuesto)
+  hybrid DELETE /movimientos/1   sin token    -> 405 (no expuesto)
+  hybrid PATCH  /movimientos/1   sin token    -> 405 (no expuesto)
+
+Cauth dinámica = 36/36 = 100% (pares con 401 / pares probados, 3 modos)

@@ -1,0 +1,4 @@
+semilla=2026 n=9000 inexistentes=300 invalidos=300 solicitudes_por_modo=9600
+none: 9600 solicitudes en 465 s, 3377 resets, códigos {200: 6387, 401: 201, 404: 205, 405: 2807}
+rbac: 9600 solicitudes en 460 s, 2594 resets, códigos {200: 5604, 401: 201, 404: 988, 405: 2807}
+hybrid: 9600 solicitudes en 251 s, 222 resets, códigos {200: 605, 401: 201, 403: 321, 404: 5666, 405: 2807}

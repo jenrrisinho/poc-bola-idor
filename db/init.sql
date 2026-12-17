@@ -81,3 +81,66 @@ INSERT INTO tickets (soporte, tipo, recurso_id, estado) VALUES
   ('carla', 'documento', 2, 'cerrado'),   -- ticket cerrado: no da acceso
   ('elena', 'documento', 2, 'abierto'),   -- Elena es de 'sur' y el documento de 'norte': P6 deniega
   ('carla', 'cuenta',    1, 'abierto');   -- da lectura de la cuenta 1 y de sus movimientos
+
+-- ---------------------------------------------------------------------------
+-- Datos FICTICIOS adicionales para la medición (pruebas/medir.py).
+-- Se generan con aritmética fija (sin azar): el resultado es siempre el mismo.
+-- No tocan las filas de arriba: los usuarios originales no reciben recursos ni tickets nuevos.
+-- ---------------------------------------------------------------------------
+
+-- Usuarios u07 a u40 (34): tercera organización 'centro'.
+--   soporte si i es múltiplo de 5 (u10, u15, ..., u40); los demás, cliente.
+--   suspendido si i es múltiplo de 7 (u07, u14, u21, u28, u35).
+INSERT INTO usuarios (sub, nombre, rol, org, status)
+SELECT 'u' || lpad(i::text, 2, '0'),
+       'Usuario ficticio ' || i,
+       CASE WHEN i % 5 = 0 THEN 'soporte' ELSE 'cliente' END,
+       (ARRAY['norte', 'sur', 'centro'])[i % 3 + 1],
+       CASE WHEN i % 7 = 0 THEN 'suspendido' ELSE 'activo' END
+FROM generate_series(7, 40) AS i;
+
+-- Clientes nuevos numerados desde 0 (k), para repartirles recursos.
+CREATE TEMP VIEW clientes_nuevos AS
+  SELECT sub, org, row_number() OVER (ORDER BY sub) - 1 AS k
+  FROM usuarios WHERE rol = 'cliente' AND sub LIKE 'u%';
+CREATE TEMP VIEW soportes_nuevos AS
+  SELECT sub, row_number() OVER (ORDER BY sub) - 1 AS k
+  FROM usuarios WHERE rol = 'soporte' AND sub LIKE 'u%';
+
+-- Documentos 7 a 206 (200). La organización es la de su dueño.
+INSERT INTO documentos (owner, org, status, titulo, contenido)
+SELECT c.sub, c.org,
+       (ARRAY['borrador', 'enviado', 'cerrado'])[(g / 2) % 3 + 1],
+       'Documento ficticio ' || g, 'Contenido de prueba ' || g
+FROM generate_series(1, 200) AS g
+JOIN clientes_nuevos c ON c.k = (g * 7) % (SELECT count(*) FROM clientes_nuevos)
+ORDER BY g;
+
+-- Cuentas 5 a 64 (60): cerrada si g es múltiplo de 5.
+INSERT INTO cuentas (owner, org, status, alias, saldo)
+SELECT c.sub, c.org,
+       CASE WHEN g % 5 = 0 THEN 'cerrada' ELSE 'activa' END,
+       'Cuenta ficticia ' || g, (g * 137) % 5000 + 0.50
+FROM generate_series(1, 60) AS g
+JOIN clientes_nuevos c ON c.k = (g * 11) % (SELECT count(*) FROM clientes_nuevos)
+ORDER BY g;
+
+-- Movimientos 5 a 154 (150), repartidos entre las cuentas nuevas (5 a 64).
+INSERT INTO movimientos (cuenta_id, fecha, descripcion, monto)
+SELECT 5 + (g * 13) % 60, DATE '2026-11-01' + g % 45, 'Movimiento ficticio ' || g, (g * 53) % 400 - 200
+FROM generate_series(1, 150) AS g
+ORDER BY g;
+
+-- Tickets 5 a 84 (80) de los soportes nuevos: 3 de cada 4 sobre documentos y 1 sobre cuentas;
+-- cerrado si g es múltiplo de 3. El recurso no se elige por organización, así que muchos
+-- tickets cruzan organizaciones (P6).
+INSERT INTO tickets (soporte, tipo, recurso_id, estado)
+SELECT s.sub,
+       CASE WHEN g % 4 = 0 THEN 'cuenta' ELSE 'documento' END,
+       CASE WHEN g % 4 = 0 THEN 5 + (g * 3) % 60 ELSE 7 + (g * 17) % 200 END,
+       CASE WHEN g % 3 = 0 THEN 'cerrado' ELSE 'abierto' END
+FROM generate_series(1, 80) AS g
+JOIN soportes_nuevos s ON s.k = g % (SELECT count(*) FROM soportes_nuevos)
+ORDER BY g;
+
+DROP VIEW clientes_nuevos, soportes_nuevos;
