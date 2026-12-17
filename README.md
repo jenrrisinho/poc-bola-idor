@@ -19,7 +19,7 @@ Una API de una plataforma financiera ficticia (documentos, cuentas y movimientos
 - `db/init.sql`: esquema y datos ficticios.
 - `pruebas/humo.sh`: prueba rápida de los mismos casos en los tres modos; `pruebas/falla_opa.sh`: falla segura con OPA caído.
 - `scripts/`, `VALIDACION.md`: validación independiente (Π\*, métricas, IA) de Anderson.
-- `docs/`: reglas de negocio (`REGLAS.md`), ecuaciones, DFD, matriz manual de 30 casos y registros de ejemplo.
+- `docs/`: reglas de negocio (`REGLAS.md`), ecuaciones, DFD, matriz manual de 30 casos, registros de ejemplo, capturas del Break & Repair (`capturas/`) y guion del video (`GUION_VIDEO.md`).
 - `resultados/`: datos medidos y resultados calculados.
 - `logs/`: registro de decisiones en JSON Lines (se crea al usar la API).
 
