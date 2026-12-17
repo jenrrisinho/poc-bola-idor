@@ -1,0 +1,24 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",fontname="DejaVu Sans",nodesep=.35,ranksep=.48];
+ node [fontname="DejaVu Sans", fontsize=12, shape=box, style="rounded,filled", fillcolor="#EDF4FA", color="#31536B"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#415669"];
+ user [label="E1 Cliente / soporte /\ngenerador de pruebas",fillcolor="#F1F1F1"];
+ subgraph cluster_api {label="Frontera de aplicación (propuesta)"; color="#8795A1"; style=dashed;
+ auth [label="Proceso 1 · Autenticación\nValidar JWT"];
+ pep [label="Proceso 2 · API / PEP\nResolver contexto y aplicar decisión"];
+ auth -> pep [label="Identidad validada"];
+ }
+ opa [label="Proceso 3 · OPA / PDP\nR1, P1–P6, L4"];
+ db [label="D1 Base de datos\nUsuarios, recursos, tickets",shape=cylinder];
+ log [label="D2 Registro de decisiones\nJSONL",shape=cylinder];
+ ia [label="Proceso 4 · Isolation Forest\nAnálisis fuera de línea"];
+ analyst [label="E2 Revisor humano",fillcolor="#F1F1F1"];
+ user -> auth [label="Solicitud + JWT"];
+ pep -> opa [dir=both,label="Contexto / decisión\n(solo hybrid)"];
+ pep -> db [dir=both,label="Atributos /\noperación permitida"];
+ pep -> log [label="Decisión y contexto"];
+ log -> ia [label="Eventos"];
+ ia -> analyst [label="Alertas / recomendaciones"];
+ pep -> user [label="Respuesta HTTP",constraint=false,style=dashed];
+ {rank=same; opa; db; log;}
+}

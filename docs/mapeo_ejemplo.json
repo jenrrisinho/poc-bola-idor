@@ -1,0 +1,7 @@
+{
+  "usuarios": "SELECT sub, roles, org, status FROM usuarios",
+  "documentos": "SELECT id, owner, org, status FROM documentos",
+  "cuentas": "SELECT id, owner, org, status FROM cuentas",
+  "movimientos": "SELECT id, cuenta_id FROM movimientos",
+  "tickets": "SELECT sub, type, resource_id, status FROM tickets"
+}

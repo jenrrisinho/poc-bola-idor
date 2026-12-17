@@ -1,0 +1,2992 @@
+{
+  "usuarios": [
+    {
+      "sub": "ana",
+      "roles": "cliente",
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "beto",
+      "roles": "cliente",
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "carla",
+      "roles": "soporte",
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "diego",
+      "roles": "cliente",
+      "org": "sur",
+      "status": "activo"
+    },
+    {
+      "sub": "elena",
+      "roles": "soporte",
+      "org": "sur",
+      "status": "activo"
+    },
+    {
+      "sub": "fabio",
+      "roles": "cliente",
+      "org": "norte",
+      "status": "suspendido"
+    },
+    {
+      "sub": "u07",
+      "roles": "cliente",
+      "org": "sur",
+      "status": "suspendido"
+    },
+    {
+      "sub": "u08",
+      "roles": "cliente",
+      "org": "centro",
+      "status": "activo"
+    },
+    {
+      "sub": "u09",
+      "roles": "cliente",
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "u10",
+      "roles": "soporte",
+      "org": "sur",
+      "status": "activo"
+    },
+    {
+      "sub": "u11",
+      "roles": "cliente",
+      "org": "centro",
+      "status": "activo"
+    },
+    {
+      "sub": "u12",
+      "roles": "cliente",
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "u13",
+      "roles": "cliente",
+      "org": "sur",
+      "status": "activo"
+    },
+    {
+      "sub": "u14",
+      "roles": "cliente",
+      "org": "centro",
+      "status": "suspendido"
+    },
+    {
+      "sub": "u15",
+      "roles": "soporte",
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "u16",
+      "roles": "cliente",
+      "org": "sur",
+      "status": "activo"
+    },
+    {
+      "sub": "u17",
+      "roles": "cliente",
+      "org": "centro",
+      "status": "activo"
+    },
+    {
+      "sub": "u18",
+      "roles": "cliente",
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "u19",
+      "roles": "cliente",
+      "org": "sur",
+      "status": "activo"
+    },
+    {
+      "sub": "u20",
+      "roles": "soporte",
+      "org": "centro",
+      "status": "activo"
+    },
+    {
+      "sub": "u21",
+      "roles": "cliente",
+      "org": "norte",
+      "status": "suspendido"
+    },
+    {
+      "sub": "u22",
+      "roles": "cliente",
+      "org": "sur",
+      "status": "activo"
+    },
+    {
+      "sub": "u23",
+      "roles": "cliente",
+      "org": "centro",
+      "status": "activo"
+    },
+    {
+      "sub": "u24",
+      "roles": "cliente",
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "u25",
+      "roles": "soporte",
+      "org": "sur",
+      "status": "activo"
+    },
+    {
+      "sub": "u26",
+      "roles": "cliente",
+      "org": "centro",
+      "status": "activo"
+    },
+    {
+      "sub": "u27",
+      "roles": "cliente",
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "u28",
+      "roles": "cliente",
+      "org": "sur",
+      "status": "suspendido"
+    },
+    {
+      "sub": "u29",
+      "roles": "cliente",
+      "org": "centro",
+      "status": "activo"
+    },
+    {
+      "sub": "u30",
+      "roles": "soporte",
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "u31",
+      "roles": "cliente",
+      "org": "sur",
+      "status": "activo"
+    },
+    {
+      "sub": "u32",
+      "roles": "cliente",
+      "org": "centro",
+      "status": "activo"
+    },
+    {
+      "sub": "u33",
+      "roles": "cliente",
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "u34",
+      "roles": "cliente",
+      "org": "sur",
+      "status": "activo"
+    },
+    {
+      "sub": "u35",
+      "roles": "soporte",
+      "org": "centro",
+      "status": "suspendido"
+    },
+    {
+      "sub": "u36",
+      "roles": "cliente",
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "u37",
+      "roles": "cliente",
+      "org": "sur",
+      "status": "activo"
+    },
+    {
+      "sub": "u38",
+      "roles": "cliente",
+      "org": "centro",
+      "status": "activo"
+    },
+    {
+      "sub": "u39",
+      "roles": "cliente",
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "u40",
+      "roles": "soporte",
+      "org": "sur",
+      "status": "activo"
+    }
+  ],
+  "documentos": [
+    {
+      "id": 1,
+      "owner": "ana",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 2,
+      "owner": "beto",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 3,
+      "owner": "ana",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 4,
+      "owner": "ana",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 5,
+      "owner": "diego",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 6,
+      "owner": "fabio",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 7,
+      "owner": "u16",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 8,
+      "owner": "u24",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 9,
+      "owner": "u33",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 10,
+      "owner": "u08",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 11,
+      "owner": "u17",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 12,
+      "owner": "u26",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 13,
+      "owner": "u34",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 14,
+      "owner": "u09",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 15,
+      "owner": "u18",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 16,
+      "owner": "u27",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 17,
+      "owner": "u36",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 18,
+      "owner": "u11",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 19,
+      "owner": "u19",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 20,
+      "owner": "u28",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 21,
+      "owner": "u37",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 22,
+      "owner": "u12",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 23,
+      "owner": "u21",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 24,
+      "owner": "u29",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 25,
+      "owner": "u38",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 26,
+      "owner": "u13",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 27,
+      "owner": "u22",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 28,
+      "owner": "u31",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 29,
+      "owner": "u39",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 30,
+      "owner": "u14",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 31,
+      "owner": "u23",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 32,
+      "owner": "u32",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 33,
+      "owner": "u07",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 34,
+      "owner": "u16",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 35,
+      "owner": "u24",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 36,
+      "owner": "u33",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 37,
+      "owner": "u08",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 38,
+      "owner": "u17",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 39,
+      "owner": "u26",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 40,
+      "owner": "u34",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 41,
+      "owner": "u09",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 42,
+      "owner": "u18",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 43,
+      "owner": "u27",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 44,
+      "owner": "u36",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 45,
+      "owner": "u11",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 46,
+      "owner": "u19",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 47,
+      "owner": "u28",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 48,
+      "owner": "u37",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 49,
+      "owner": "u12",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 50,
+      "owner": "u21",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 51,
+      "owner": "u29",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 52,
+      "owner": "u38",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 53,
+      "owner": "u13",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 54,
+      "owner": "u22",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 55,
+      "owner": "u31",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 56,
+      "owner": "u39",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 57,
+      "owner": "u14",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 58,
+      "owner": "u23",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 59,
+      "owner": "u32",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 60,
+      "owner": "u07",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 61,
+      "owner": "u16",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 62,
+      "owner": "u24",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 63,
+      "owner": "u33",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 64,
+      "owner": "u08",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 65,
+      "owner": "u17",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 66,
+      "owner": "u26",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 67,
+      "owner": "u34",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 68,
+      "owner": "u09",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 69,
+      "owner": "u18",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 70,
+      "owner": "u27",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 71,
+      "owner": "u36",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 72,
+      "owner": "u11",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 73,
+      "owner": "u19",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 74,
+      "owner": "u28",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 75,
+      "owner": "u37",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 76,
+      "owner": "u12",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 77,
+      "owner": "u21",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 78,
+      "owner": "u29",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 79,
+      "owner": "u38",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 80,
+      "owner": "u13",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 81,
+      "owner": "u22",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 82,
+      "owner": "u31",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 83,
+      "owner": "u39",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 84,
+      "owner": "u14",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 85,
+      "owner": "u23",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 86,
+      "owner": "u32",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 87,
+      "owner": "u07",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 88,
+      "owner": "u16",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 89,
+      "owner": "u24",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 90,
+      "owner": "u33",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 91,
+      "owner": "u08",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 92,
+      "owner": "u17",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 93,
+      "owner": "u26",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 94,
+      "owner": "u34",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 95,
+      "owner": "u09",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 96,
+      "owner": "u18",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 97,
+      "owner": "u27",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 98,
+      "owner": "u36",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 99,
+      "owner": "u11",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 100,
+      "owner": "u19",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 101,
+      "owner": "u28",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 102,
+      "owner": "u37",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 103,
+      "owner": "u12",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 104,
+      "owner": "u21",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 105,
+      "owner": "u29",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 106,
+      "owner": "u38",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 107,
+      "owner": "u13",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 108,
+      "owner": "u22",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 109,
+      "owner": "u31",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 110,
+      "owner": "u39",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 111,
+      "owner": "u14",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 112,
+      "owner": "u23",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 113,
+      "owner": "u32",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 114,
+      "owner": "u07",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 115,
+      "owner": "u16",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 116,
+      "owner": "u24",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 117,
+      "owner": "u33",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 118,
+      "owner": "u08",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 119,
+      "owner": "u17",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 120,
+      "owner": "u26",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 121,
+      "owner": "u34",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 122,
+      "owner": "u09",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 123,
+      "owner": "u18",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 124,
+      "owner": "u27",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 125,
+      "owner": "u36",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 126,
+      "owner": "u11",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 127,
+      "owner": "u19",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 128,
+      "owner": "u28",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 129,
+      "owner": "u37",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 130,
+      "owner": "u12",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 131,
+      "owner": "u21",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 132,
+      "owner": "u29",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 133,
+      "owner": "u38",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 134,
+      "owner": "u13",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 135,
+      "owner": "u22",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 136,
+      "owner": "u31",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 137,
+      "owner": "u39",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 138,
+      "owner": "u14",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 139,
+      "owner": "u23",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 140,
+      "owner": "u32",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 141,
+      "owner": "u07",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 142,
+      "owner": "u16",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 143,
+      "owner": "u24",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 144,
+      "owner": "u33",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 145,
+      "owner": "u08",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 146,
+      "owner": "u17",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 147,
+      "owner": "u26",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 148,
+      "owner": "u34",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 149,
+      "owner": "u09",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 150,
+      "owner": "u18",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 151,
+      "owner": "u27",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 152,
+      "owner": "u36",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 153,
+      "owner": "u11",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 154,
+      "owner": "u19",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 155,
+      "owner": "u28",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 156,
+      "owner": "u37",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 157,
+      "owner": "u12",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 158,
+      "owner": "u21",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 159,
+      "owner": "u29",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 160,
+      "owner": "u38",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 161,
+      "owner": "u13",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 162,
+      "owner": "u22",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 163,
+      "owner": "u31",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 164,
+      "owner": "u39",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 165,
+      "owner": "u14",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 166,
+      "owner": "u23",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 167,
+      "owner": "u32",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 168,
+      "owner": "u07",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 169,
+      "owner": "u16",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 170,
+      "owner": "u24",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 171,
+      "owner": "u33",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 172,
+      "owner": "u08",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 173,
+      "owner": "u17",
+      "org": "centro",
+      "status": "cerrado"
+    },
+    {
+      "id": 174,
+      "owner": "u26",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 175,
+      "owner": "u34",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 176,
+      "owner": "u09",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 177,
+      "owner": "u18",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 178,
+      "owner": "u27",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 179,
+      "owner": "u36",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 180,
+      "owner": "u11",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 181,
+      "owner": "u19",
+      "org": "sur",
+      "status": "borrador"
+    },
+    {
+      "id": 182,
+      "owner": "u28",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 183,
+      "owner": "u37",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 184,
+      "owner": "u12",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 185,
+      "owner": "u21",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 186,
+      "owner": "u29",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 187,
+      "owner": "u38",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 188,
+      "owner": "u13",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 189,
+      "owner": "u22",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 190,
+      "owner": "u31",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 191,
+      "owner": "u39",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 192,
+      "owner": "u14",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 193,
+      "owner": "u23",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 194,
+      "owner": "u32",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 195,
+      "owner": "u07",
+      "org": "sur",
+      "status": "enviado"
+    },
+    {
+      "id": 196,
+      "owner": "u16",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 197,
+      "owner": "u24",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 198,
+      "owner": "u33",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 199,
+      "owner": "u08",
+      "org": "centro",
+      "status": "borrador"
+    },
+    {
+      "id": 200,
+      "owner": "u17",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 201,
+      "owner": "u26",
+      "org": "centro",
+      "status": "enviado"
+    },
+    {
+      "id": 202,
+      "owner": "u34",
+      "org": "sur",
+      "status": "cerrado"
+    },
+    {
+      "id": 203,
+      "owner": "u09",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 204,
+      "owner": "u18",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 205,
+      "owner": "u27",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 206,
+      "owner": "u36",
+      "org": "norte",
+      "status": "enviado"
+    }
+  ],
+  "cuentas": [
+    {
+      "id": 1,
+      "owner": "ana",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 2,
+      "owner": "beto",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 3,
+      "owner": "diego",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 4,
+      "owner": "ana",
+      "org": "norte",
+      "status": "cerrada"
+    },
+    {
+      "id": 5,
+      "owner": "u21",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 6,
+      "owner": "u34",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 7,
+      "owner": "u14",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 8,
+      "owner": "u28",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 9,
+      "owner": "u08",
+      "org": "centro",
+      "status": "cerrada"
+    },
+    {
+      "id": 10,
+      "owner": "u22",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 11,
+      "owner": "u36",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 12,
+      "owner": "u16",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 13,
+      "owner": "u29",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 14,
+      "owner": "u09",
+      "org": "norte",
+      "status": "cerrada"
+    },
+    {
+      "id": 15,
+      "owner": "u23",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 16,
+      "owner": "u37",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 17,
+      "owner": "u17",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 18,
+      "owner": "u31",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 19,
+      "owner": "u11",
+      "org": "centro",
+      "status": "cerrada"
+    },
+    {
+      "id": 20,
+      "owner": "u24",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 21,
+      "owner": "u38",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 22,
+      "owner": "u18",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 23,
+      "owner": "u32",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 24,
+      "owner": "u12",
+      "org": "norte",
+      "status": "cerrada"
+    },
+    {
+      "id": 25,
+      "owner": "u26",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 26,
+      "owner": "u39",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 27,
+      "owner": "u19",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 28,
+      "owner": "u33",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 29,
+      "owner": "u13",
+      "org": "sur",
+      "status": "cerrada"
+    },
+    {
+      "id": 30,
+      "owner": "u27",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 31,
+      "owner": "u07",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 32,
+      "owner": "u21",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 33,
+      "owner": "u34",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 34,
+      "owner": "u14",
+      "org": "centro",
+      "status": "cerrada"
+    },
+    {
+      "id": 35,
+      "owner": "u28",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 36,
+      "owner": "u08",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 37,
+      "owner": "u22",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 38,
+      "owner": "u36",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 39,
+      "owner": "u16",
+      "org": "sur",
+      "status": "cerrada"
+    },
+    {
+      "id": 40,
+      "owner": "u29",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 41,
+      "owner": "u09",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 42,
+      "owner": "u23",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 43,
+      "owner": "u37",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 44,
+      "owner": "u17",
+      "org": "centro",
+      "status": "cerrada"
+    },
+    {
+      "id": 45,
+      "owner": "u31",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 46,
+      "owner": "u11",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 47,
+      "owner": "u24",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 48,
+      "owner": "u38",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 49,
+      "owner": "u18",
+      "org": "norte",
+      "status": "cerrada"
+    },
+    {
+      "id": 50,
+      "owner": "u32",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 51,
+      "owner": "u12",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 52,
+      "owner": "u26",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 53,
+      "owner": "u39",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 54,
+      "owner": "u19",
+      "org": "sur",
+      "status": "cerrada"
+    },
+    {
+      "id": 55,
+      "owner": "u33",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 56,
+      "owner": "u13",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 57,
+      "owner": "u27",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 58,
+      "owner": "u07",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 59,
+      "owner": "u21",
+      "org": "norte",
+      "status": "cerrada"
+    },
+    {
+      "id": 60,
+      "owner": "u34",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 61,
+      "owner": "u14",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 62,
+      "owner": "u28",
+      "org": "sur",
+      "status": "activa"
+    },
+    {
+      "id": 63,
+      "owner": "u08",
+      "org": "centro",
+      "status": "activa"
+    },
+    {
+      "id": 64,
+      "owner": "u22",
+      "org": "sur",
+      "status": "cerrada"
+    }
+  ],
+  "movimientos": [
+    {
+      "id": 1,
+      "cuenta_id": 1
+    },
+    {
+      "id": 2,
+      "cuenta_id": 1
+    },
+    {
+      "id": 3,
+      "cuenta_id": 2
+    },
+    {
+      "id": 4,
+      "cuenta_id": 3
+    },
+    {
+      "id": 5,
+      "cuenta_id": 18
+    },
+    {
+      "id": 6,
+      "cuenta_id": 31
+    },
+    {
+      "id": 7,
+      "cuenta_id": 44
+    },
+    {
+      "id": 8,
+      "cuenta_id": 57
+    },
+    {
+      "id": 9,
+      "cuenta_id": 10
+    },
+    {
+      "id": 10,
+      "cuenta_id": 23
+    },
+    {
+      "id": 11,
+      "cuenta_id": 36
+    },
+    {
+      "id": 12,
+      "cuenta_id": 49
+    },
+    {
+      "id": 13,
+      "cuenta_id": 62
+    },
+    {
+      "id": 14,
+      "cuenta_id": 15
+    },
+    {
+      "id": 15,
+      "cuenta_id": 28
+    },
+    {
+      "id": 16,
+      "cuenta_id": 41
+    },
+    {
+      "id": 17,
+      "cuenta_id": 54
+    },
+    {
+      "id": 18,
+      "cuenta_id": 7
+    },
+    {
+      "id": 19,
+      "cuenta_id": 20
+    },
+    {
+      "id": 20,
+      "cuenta_id": 33
+    },
+    {
+      "id": 21,
+      "cuenta_id": 46
+    },
+    {
+      "id": 22,
+      "cuenta_id": 59
+    },
+    {
+      "id": 23,
+      "cuenta_id": 12
+    },
+    {
+      "id": 24,
+      "cuenta_id": 25
+    },
+    {
+      "id": 25,
+      "cuenta_id": 38
+    },
+    {
+      "id": 26,
+      "cuenta_id": 51
+    },
+    {
+      "id": 27,
+      "cuenta_id": 64
+    },
+    {
+      "id": 28,
+      "cuenta_id": 17
+    },
+    {
+      "id": 29,
+      "cuenta_id": 30
+    },
+    {
+      "id": 30,
+      "cuenta_id": 43
+    },
+    {
+      "id": 31,
+      "cuenta_id": 56
+    },
+    {
+      "id": 32,
+      "cuenta_id": 9
+    },
+    {
+      "id": 33,
+      "cuenta_id": 22
+    },
+    {
+      "id": 34,
+      "cuenta_id": 35
+    },
+    {
+      "id": 35,
+      "cuenta_id": 48
+    },
+    {
+      "id": 36,
+      "cuenta_id": 61
+    },
+    {
+      "id": 37,
+      "cuenta_id": 14
+    },
+    {
+      "id": 38,
+      "cuenta_id": 27
+    },
+    {
+      "id": 39,
+      "cuenta_id": 40
+    },
+    {
+      "id": 40,
+      "cuenta_id": 53
+    },
+    {
+      "id": 41,
+      "cuenta_id": 6
+    },
+    {
+      "id": 42,
+      "cuenta_id": 19
+    },
+    {
+      "id": 43,
+      "cuenta_id": 32
+    },
+    {
+      "id": 44,
+      "cuenta_id": 45
+    },
+    {
+      "id": 45,
+      "cuenta_id": 58
+    },
+    {
+      "id": 46,
+      "cuenta_id": 11
+    },
+    {
+      "id": 47,
+      "cuenta_id": 24
+    },
+    {
+      "id": 48,
+      "cuenta_id": 37
+    },
+    {
+      "id": 49,
+      "cuenta_id": 50
+    },
+    {
+      "id": 50,
+      "cuenta_id": 63
+    },
+    {
+      "id": 51,
+      "cuenta_id": 16
+    },
+    {
+      "id": 52,
+      "cuenta_id": 29
+    },
+    {
+      "id": 53,
+      "cuenta_id": 42
+    },
+    {
+      "id": 54,
+      "cuenta_id": 55
+    },
+    {
+      "id": 55,
+      "cuenta_id": 8
+    },
+    {
+      "id": 56,
+      "cuenta_id": 21
+    },
+    {
+      "id": 57,
+      "cuenta_id": 34
+    },
+    {
+      "id": 58,
+      "cuenta_id": 47
+    },
+    {
+      "id": 59,
+      "cuenta_id": 60
+    },
+    {
+      "id": 60,
+      "cuenta_id": 13
+    },
+    {
+      "id": 61,
+      "cuenta_id": 26
+    },
+    {
+      "id": 62,
+      "cuenta_id": 39
+    },
+    {
+      "id": 63,
+      "cuenta_id": 52
+    },
+    {
+      "id": 64,
+      "cuenta_id": 5
+    },
+    {
+      "id": 65,
+      "cuenta_id": 18
+    },
+    {
+      "id": 66,
+      "cuenta_id": 31
+    },
+    {
+      "id": 67,
+      "cuenta_id": 44
+    },
+    {
+      "id": 68,
+      "cuenta_id": 57
+    },
+    {
+      "id": 69,
+      "cuenta_id": 10
+    },
+    {
+      "id": 70,
+      "cuenta_id": 23
+    },
+    {
+      "id": 71,
+      "cuenta_id": 36
+    },
+    {
+      "id": 72,
+      "cuenta_id": 49
+    },
+    {
+      "id": 73,
+      "cuenta_id": 62
+    },
+    {
+      "id": 74,
+      "cuenta_id": 15
+    },
+    {
+      "id": 75,
+      "cuenta_id": 28
+    },
+    {
+      "id": 76,
+      "cuenta_id": 41
+    },
+    {
+      "id": 77,
+      "cuenta_id": 54
+    },
+    {
+      "id": 78,
+      "cuenta_id": 7
+    },
+    {
+      "id": 79,
+      "cuenta_id": 20
+    },
+    {
+      "id": 80,
+      "cuenta_id": 33
+    },
+    {
+      "id": 81,
+      "cuenta_id": 46
+    },
+    {
+      "id": 82,
+      "cuenta_id": 59
+    },
+    {
+      "id": 83,
+      "cuenta_id": 12
+    },
+    {
+      "id": 84,
+      "cuenta_id": 25
+    },
+    {
+      "id": 85,
+      "cuenta_id": 38
+    },
+    {
+      "id": 86,
+      "cuenta_id": 51
+    },
+    {
+      "id": 87,
+      "cuenta_id": 64
+    },
+    {
+      "id": 88,
+      "cuenta_id": 17
+    },
+    {
+      "id": 89,
+      "cuenta_id": 30
+    },
+    {
+      "id": 90,
+      "cuenta_id": 43
+    },
+    {
+      "id": 91,
+      "cuenta_id": 56
+    },
+    {
+      "id": 92,
+      "cuenta_id": 9
+    },
+    {
+      "id": 93,
+      "cuenta_id": 22
+    },
+    {
+      "id": 94,
+      "cuenta_id": 35
+    },
+    {
+      "id": 95,
+      "cuenta_id": 48
+    },
+    {
+      "id": 96,
+      "cuenta_id": 61
+    },
+    {
+      "id": 97,
+      "cuenta_id": 14
+    },
+    {
+      "id": 98,
+      "cuenta_id": 27
+    },
+    {
+      "id": 99,
+      "cuenta_id": 40
+    },
+    {
+      "id": 100,
+      "cuenta_id": 53
+    },
+    {
+      "id": 101,
+      "cuenta_id": 6
+    },
+    {
+      "id": 102,
+      "cuenta_id": 19
+    },
+    {
+      "id": 103,
+      "cuenta_id": 32
+    },
+    {
+      "id": 104,
+      "cuenta_id": 45
+    },
+    {
+      "id": 105,
+      "cuenta_id": 58
+    },
+    {
+      "id": 106,
+      "cuenta_id": 11
+    },
+    {
+      "id": 107,
+      "cuenta_id": 24
+    },
+    {
+      "id": 108,
+      "cuenta_id": 37
+    },
+    {
+      "id": 109,
+      "cuenta_id": 50
+    },
+    {
+      "id": 110,
+      "cuenta_id": 63
+    },
+    {
+      "id": 111,
+      "cuenta_id": 16
+    },
+    {
+      "id": 112,
+      "cuenta_id": 29
+    },
+    {
+      "id": 113,
+      "cuenta_id": 42
+    },
+    {
+      "id": 114,
+      "cuenta_id": 55
+    },
+    {
+      "id": 115,
+      "cuenta_id": 8
+    },
+    {
+      "id": 116,
+      "cuenta_id": 21
+    },
+    {
+      "id": 117,
+      "cuenta_id": 34
+    },
+    {
+      "id": 118,
+      "cuenta_id": 47
+    },
+    {
+      "id": 119,
+      "cuenta_id": 60
+    },
+    {
+      "id": 120,
+      "cuenta_id": 13
+    },
+    {
+      "id": 121,
+      "cuenta_id": 26
+    },
+    {
+      "id": 122,
+      "cuenta_id": 39
+    },
+    {
+      "id": 123,
+      "cuenta_id": 52
+    },
+    {
+      "id": 124,
+      "cuenta_id": 5
+    },
+    {
+      "id": 125,
+      "cuenta_id": 18
+    },
+    {
+      "id": 126,
+      "cuenta_id": 31
+    },
+    {
+      "id": 127,
+      "cuenta_id": 44
+    },
+    {
+      "id": 128,
+      "cuenta_id": 57
+    },
+    {
+      "id": 129,
+      "cuenta_id": 10
+    },
+    {
+      "id": 130,
+      "cuenta_id": 23
+    },
+    {
+      "id": 131,
+      "cuenta_id": 36
+    },
+    {
+      "id": 132,
+      "cuenta_id": 49
+    },
+    {
+      "id": 133,
+      "cuenta_id": 62
+    },
+    {
+      "id": 134,
+      "cuenta_id": 15
+    },
+    {
+      "id": 135,
+      "cuenta_id": 28
+    },
+    {
+      "id": 136,
+      "cuenta_id": 41
+    },
+    {
+      "id": 137,
+      "cuenta_id": 54
+    },
+    {
+      "id": 138,
+      "cuenta_id": 7
+    },
+    {
+      "id": 139,
+      "cuenta_id": 20
+    },
+    {
+      "id": 140,
+      "cuenta_id": 33
+    },
+    {
+      "id": 141,
+      "cuenta_id": 46
+    },
+    {
+      "id": 142,
+      "cuenta_id": 59
+    },
+    {
+      "id": 143,
+      "cuenta_id": 12
+    },
+    {
+      "id": 144,
+      "cuenta_id": 25
+    },
+    {
+      "id": 145,
+      "cuenta_id": 38
+    },
+    {
+      "id": 146,
+      "cuenta_id": 51
+    },
+    {
+      "id": 147,
+      "cuenta_id": 64
+    },
+    {
+      "id": 148,
+      "cuenta_id": 17
+    },
+    {
+      "id": 149,
+      "cuenta_id": 30
+    },
+    {
+      "id": 150,
+      "cuenta_id": 43
+    },
+    {
+      "id": 151,
+      "cuenta_id": 56
+    },
+    {
+      "id": 152,
+      "cuenta_id": 9
+    },
+    {
+      "id": 153,
+      "cuenta_id": 22
+    },
+    {
+      "id": 154,
+      "cuenta_id": 35
+    }
+  ],
+  "tickets": [
+    {
+      "sub": "carla",
+      "type": "documento",
+      "resource_id": 1,
+      "status": "abierto"
+    },
+    {
+      "sub": "carla",
+      "type": "documento",
+      "resource_id": 2,
+      "status": "cerrado"
+    },
+    {
+      "sub": "elena",
+      "type": "documento",
+      "resource_id": 2,
+      "status": "abierto"
+    },
+    {
+      "sub": "carla",
+      "type": "cuenta",
+      "resource_id": 1,
+      "status": "abierto"
+    },
+    {
+      "sub": "u15",
+      "type": "documento",
+      "resource_id": 24,
+      "status": "abierto"
+    },
+    {
+      "sub": "u20",
+      "type": "documento",
+      "resource_id": 41,
+      "status": "abierto"
+    },
+    {
+      "sub": "u25",
+      "type": "documento",
+      "resource_id": 58,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u30",
+      "type": "cuenta",
+      "resource_id": 17,
+      "status": "abierto"
+    },
+    {
+      "sub": "u35",
+      "type": "documento",
+      "resource_id": 92,
+      "status": "abierto"
+    },
+    {
+      "sub": "u40",
+      "type": "documento",
+      "resource_id": 109,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u10",
+      "type": "documento",
+      "resource_id": 126,
+      "status": "abierto"
+    },
+    {
+      "sub": "u15",
+      "type": "cuenta",
+      "resource_id": 29,
+      "status": "abierto"
+    },
+    {
+      "sub": "u20",
+      "type": "documento",
+      "resource_id": 160,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u25",
+      "type": "documento",
+      "resource_id": 177,
+      "status": "abierto"
+    },
+    {
+      "sub": "u30",
+      "type": "documento",
+      "resource_id": 194,
+      "status": "abierto"
+    },
+    {
+      "sub": "u35",
+      "type": "cuenta",
+      "resource_id": 41,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u40",
+      "type": "documento",
+      "resource_id": 28,
+      "status": "abierto"
+    },
+    {
+      "sub": "u10",
+      "type": "documento",
+      "resource_id": 45,
+      "status": "abierto"
+    },
+    {
+      "sub": "u15",
+      "type": "documento",
+      "resource_id": 62,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u20",
+      "type": "cuenta",
+      "resource_id": 53,
+      "status": "abierto"
+    },
+    {
+      "sub": "u25",
+      "type": "documento",
+      "resource_id": 96,
+      "status": "abierto"
+    },
+    {
+      "sub": "u30",
+      "type": "documento",
+      "resource_id": 113,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u35",
+      "type": "documento",
+      "resource_id": 130,
+      "status": "abierto"
+    },
+    {
+      "sub": "u40",
+      "type": "cuenta",
+      "resource_id": 5,
+      "status": "abierto"
+    },
+    {
+      "sub": "u10",
+      "type": "documento",
+      "resource_id": 164,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u15",
+      "type": "documento",
+      "resource_id": 181,
+      "status": "abierto"
+    },
+    {
+      "sub": "u20",
+      "type": "documento",
+      "resource_id": 198,
+      "status": "abierto"
+    },
+    {
+      "sub": "u25",
+      "type": "cuenta",
+      "resource_id": 17,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u30",
+      "type": "documento",
+      "resource_id": 32,
+      "status": "abierto"
+    },
+    {
+      "sub": "u35",
+      "type": "documento",
+      "resource_id": 49,
+      "status": "abierto"
+    },
+    {
+      "sub": "u40",
+      "type": "documento",
+      "resource_id": 66,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u10",
+      "type": "cuenta",
+      "resource_id": 29,
+      "status": "abierto"
+    },
+    {
+      "sub": "u15",
+      "type": "documento",
+      "resource_id": 100,
+      "status": "abierto"
+    },
+    {
+      "sub": "u20",
+      "type": "documento",
+      "resource_id": 117,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u25",
+      "type": "documento",
+      "resource_id": 134,
+      "status": "abierto"
+    },
+    {
+      "sub": "u30",
+      "type": "cuenta",
+      "resource_id": 41,
+      "status": "abierto"
+    },
+    {
+      "sub": "u35",
+      "type": "documento",
+      "resource_id": 168,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u40",
+      "type": "documento",
+      "resource_id": 185,
+      "status": "abierto"
+    },
+    {
+      "sub": "u10",
+      "type": "documento",
+      "resource_id": 202,
+      "status": "abierto"
+    },
+    {
+      "sub": "u15",
+      "type": "cuenta",
+      "resource_id": 53,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u20",
+      "type": "documento",
+      "resource_id": 36,
+      "status": "abierto"
+    },
+    {
+      "sub": "u25",
+      "type": "documento",
+      "resource_id": 53,
+      "status": "abierto"
+    },
+    {
+      "sub": "u30",
+      "type": "documento",
+      "resource_id": 70,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u35",
+      "type": "cuenta",
+      "resource_id": 5,
+      "status": "abierto"
+    },
+    {
+      "sub": "u40",
+      "type": "documento",
+      "resource_id": 104,
+      "status": "abierto"
+    },
+    {
+      "sub": "u10",
+      "type": "documento",
+      "resource_id": 121,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u15",
+      "type": "documento",
+      "resource_id": 138,
+      "status": "abierto"
+    },
+    {
+      "sub": "u20",
+      "type": "cuenta",
+      "resource_id": 17,
+      "status": "abierto"
+    },
+    {
+      "sub": "u25",
+      "type": "documento",
+      "resource_id": 172,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u30",
+      "type": "documento",
+      "resource_id": 189,
+      "status": "abierto"
+    },
+    {
+      "sub": "u35",
+      "type": "documento",
+      "resource_id": 206,
+      "status": "abierto"
+    },
+    {
+      "sub": "u40",
+      "type": "cuenta",
+      "resource_id": 29,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u10",
+      "type": "documento",
+      "resource_id": 40,
+      "status": "abierto"
+    },
+    {
+      "sub": "u15",
+      "type": "documento",
+      "resource_id": 57,
+      "status": "abierto"
+    },
+    {
+      "sub": "u20",
+      "type": "documento",
+      "resource_id": 74,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u25",
+      "type": "cuenta",
+      "resource_id": 41,
+      "status": "abierto"
+    },
+    {
+      "sub": "u30",
+      "type": "documento",
+      "resource_id": 108,
+      "status": "abierto"
+    },
+    {
+      "sub": "u35",
+      "type": "documento",
+      "resource_id": 125,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u40",
+      "type": "documento",
+      "resource_id": 142,
+      "status": "abierto"
+    },
+    {
+      "sub": "u10",
+      "type": "cuenta",
+      "resource_id": 53,
+      "status": "abierto"
+    },
+    {
+      "sub": "u15",
+      "type": "documento",
+      "resource_id": 176,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u20",
+      "type": "documento",
+      "resource_id": 193,
+      "status": "abierto"
+    },
+    {
+      "sub": "u25",
+      "type": "documento",
+      "resource_id": 10,
+      "status": "abierto"
+    },
+    {
+      "sub": "u30",
+      "type": "cuenta",
+      "resource_id": 5,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u35",
+      "type": "documento",
+      "resource_id": 44,
+      "status": "abierto"
+    },
+    {
+      "sub": "u40",
+      "type": "documento",
+      "resource_id": 61,
+      "status": "abierto"
+    },
+    {
+      "sub": "u10",
+      "type": "documento",
+      "resource_id": 78,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u15",
+      "type": "cuenta",
+      "resource_id": 17,
+      "status": "abierto"
+    },
+    {
+      "sub": "u20",
+      "type": "documento",
+      "resource_id": 112,
+      "status": "abierto"
+    },
+    {
+      "sub": "u25",
+      "type": "documento",
+      "resource_id": 129,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u30",
+      "type": "documento",
+      "resource_id": 146,
+      "status": "abierto"
+    },
+    {
+      "sub": "u35",
+      "type": "cuenta",
+      "resource_id": 29,
+      "status": "abierto"
+    },
+    {
+      "sub": "u40",
+      "type": "documento",
+      "resource_id": 180,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u10",
+      "type": "documento",
+      "resource_id": 197,
+      "status": "abierto"
+    },
+    {
+      "sub": "u15",
+      "type": "documento",
+      "resource_id": 14,
+      "status": "abierto"
+    },
+    {
+      "sub": "u20",
+      "type": "cuenta",
+      "resource_id": 41,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u25",
+      "type": "documento",
+      "resource_id": 48,
+      "status": "abierto"
+    },
+    {
+      "sub": "u30",
+      "type": "documento",
+      "resource_id": 65,
+      "status": "abierto"
+    },
+    {
+      "sub": "u35",
+      "type": "documento",
+      "resource_id": 82,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u40",
+      "type": "cuenta",
+      "resource_id": 53,
+      "status": "abierto"
+    },
+    {
+      "sub": "u10",
+      "type": "documento",
+      "resource_id": 116,
+      "status": "abierto"
+    },
+    {
+      "sub": "u15",
+      "type": "documento",
+      "resource_id": 133,
+      "status": "cerrado"
+    },
+    {
+      "sub": "u20",
+      "type": "documento",
+      "resource_id": 150,
+      "status": "abierto"
+    },
+    {
+      "sub": "u25",
+      "type": "cuenta",
+      "resource_id": 5,
+      "status": "abierto"
+    }
+  ]
+}

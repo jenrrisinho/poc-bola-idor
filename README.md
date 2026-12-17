@@ -17,7 +17,10 @@ Una API de una plataforma financiera ficticia (documentos, cuentas y movimientos
 - `api/app.py`: API en FastAPI. Toda ruta con id de objeto pasa por una sola función (PEP).
 - `opa/policy.rego`: política de autorización (PDP).
 - `db/init.sql`: esquema y datos ficticios.
-- `pruebas/humo.sh`: prueba rápida de los mismos casos en los tres modos.
+- `pruebas/humo.sh`: prueba rápida de los mismos casos en los tres modos; `pruebas/falla_opa.sh`: falla segura con OPA caído.
+- `scripts/`, `VALIDACION.md`: validación independiente (Π\*, métricas, IA) de Anderson.
+- `docs/`: reglas de negocio (`REGLAS.md`), ecuaciones, DFD, matriz manual de 30 casos y registros de ejemplo.
+- `resultados/`: datos medidos y resultados calculados.
 - `logs/`: registro de decisiones en JSON Lines (se crea al usar la API).
 
 ## Cómo ejecutarlo
@@ -84,7 +87,7 @@ Formato (una fila por solicitud y modo):
 | `latencia_ms` | tiempo de ida y vuelta medido por el cliente |
 | `grupo` | `muestra`, `id_inexistente` o `token_invalido:<variante>` |
 
-**No hay columna `esperado`.** La agrega la función de Π\* de Anderson, escrita solo desde `T2/REGLAS.md` y `db/init.sql`, sin ver `app.py` ni `opa/policy.rego`: esa independencia es parte del diseño del experimento. E, L, FAR, FRR, Wilson y McNemar se calculan sobre el CSV ya etiquetado. `resultados/medicion_resumen.txt` guarda los parámetros, la duración, el número de resets y el recuento de códigos por modo.
+**No hay columna `esperado`.** La agrega la función de Π\* de Anderson, escrita solo desde `docs/REGLAS.md` y `db/init.sql`, sin ver `app.py` ni `opa/policy.rego`: esa independencia es parte del diseño del experimento. E, L, FAR, FRR, Wilson y McNemar se calculan sobre el CSV ya etiquetado. `resultados/medicion_resumen.txt` guarda los parámetros, la duración, el número de resets y el recuento de códigos por modo.
 
 ### `latencia.py`: ΔT → `resultados/latencia.csv` y `latencia_resumen.txt`
 
@@ -93,3 +96,58 @@ GET de ana sobre sus propios recursos (documentos 1, 3 y 4; cuentas 1 y 4; movim
 ### `cobertura.py`: Cauth → `resultados/cobertura.txt`
 
 Se ejecuta dentro del contenedor de la API para importar `app.py` tal como corre. (1) Inspección estática: recorre `app.routes`, marca las rutas con id de objeto y comprueba que su endpoint es el PEP (`recurso`) y que este llama a `validar_token` y `decidir`. (2) Prueba dinámica: cada par método-colección con id, sin token y con token basura, debe dar 401 en los tres modos. Los métodos que no existen para un tipo (DELETE de cuentas, PATCH y DELETE de movimientos) responden 405 antes de leer datos y se listan aparte.
+
+## Falla segura (L4): `pruebas/falla_opa.sh` → `resultados/falla_opa.txt`
+
+Detiene el contenedor de OPA durante la prueba: con OPA caído, `hybrid` responde **503** a todo, incluso al dueño, y registra `reasons: ["error_pdp"]`. Al volver OPA, las respuestas regresan a 200 (dueña) y 404 (ajeno). Nunca permite por defecto.
+
+## Validación independiente (Π\*, métricas e IA)
+
+Detalle completo en [`VALIDACION.md`](VALIDACION.md). Π\* (`scripts/pi_estrella.py`) se escribió solo desde `docs/REGLAS.md` y `db/init.sql`, sin consultar `opa/policy.rego` ni `app.py`, y no usa los códigos HTTP como etiquetas. No requiere la API: convierte `init.sql` a SQLite en memoria.
+
+```bash
+# con Python 3.11-3.13 (o en un contenedor desechable python:3.13-slim)
+python -m pip install -r requirements-validacion.txt
+python scripts/reproducir.py
+python -m pytest -q pruebas/test_validacion.py pruebas/test_datos_reales.py
+```
+
+`ejemplo_sintetico/` solo sirve para las pruebas del software de validación: **no** son resultados de la PoC.
+
+## Resultados medidos
+
+Solicitudes de `grupo = muestra` con acción disponible: 6387 distintas por modo (5782 no autorizadas y 605 legítimas según Π\*). Los 405, los ids inexistentes y los tokens inválidos se reportan aparte. Fuente: `resultados/validacion/metricas.csv`.
+
+| | none | rbac | hybrid |
+|---|---:|---:|---:|
+| E (no autorizadas bloqueadas) | 0/5782 = 0 % | 783/5782 = 13,5 % | **5782/5782 = 100 %** |
+| L (legítimas permitidas) | 605/605 | 605/605 | **605/605 = 100 %** |
+| Wilson 95 % de E | [0; 0,07 %] | [12,7; 14,4 %] | **[99,93; 100 %]** |
+| Wilson 95 % de L | [99,37; 100 %] | [99,37; 100 %] | [99,37; 100 %] |
+| P95 de latencia, GET legítimos (ms) | 19,31 | 19,16 | 28,54 |
+
+- McNemar sobre las no autorizadas: none frente a hybrid, 5782 pares discordantes; rbac frente a hybrid, 4999 (p < 10⁻¹⁰⁰⁰ en ambos).
+- ΔT = P95(hybrid) − P95(none) = **+9,23 ms** (prueba de latencia separada, no el P95 de toda la medición).
+- Cauth = **6/6** rutas y métodos con id pasan por el PEP; 36/36 pruebas sin token dan 401.
+- IA (Isolation Forest sobre los registros de ejemplo): 46 VP, 3 FP, 13 VN y 3 FN. Los FN son los intentos de fabio suspendido, que P4 bloquea igual: la IA recomienda, no decide.
+
+## Diferencias con el T1
+
+| T1 | PoC (T2) | Motivo |
+|---|---|---|
+| Dominio de pedidos, estado «facturado» | Documentos, cuentas y movimientos; estado «cerrado»/«cerrada» | Dominio financiero aprobado para el T2 (14/12/2026) |
+| Políticas P1 a P5 | Además R1 (RBAC explícita), P6 (organización distinta) y L4 (`faltan_atributos`, `error_pdp`) | Aislamiento entre organizaciones y falla segura explícita |
+| Movimientos no previstos | Heredan dueño, organización y ticket de su cuenta; solo lectura | Modelo de datos financiero |
+| Acción «crear» | Fuera de alcance | Ninguna política del T1 la cubre |
+| IdP real, JWT RS256 con JWKS y rotación | IdP simulado (`/login`, contraseña `demo`); clave RSA generada al arrancar cada API, sin JWKS ni rotación | Alcance de la PoC; se conservan firma RS256, `exp`, `iss` y `aud` |
+| Identificadores no predecibles (UUID) | Ids secuenciales | A propósito, para demostrar la enumeración; la defensa es la autorización |
+| Límite de tasa y revocación de tokens (STRIDE) | No implementados | Riesgo residual declarado |
+| — | `POST /reset` sin autenticación, solo con `ALLOW_RESET=1` | Necesario para la demo y las mediciones; no usar fuera de 127.0.0.1 |
+| — | Listados (`/me`) filtrados por dueño en los tres modos | El experimento se centra en el acceso por id |
+| — | 405 antes de validar el token para métodos inexistentes | Comportamiento de FastAPI; esos casos se excluyen de E y L |
+| Tabla 15: Anderson escribe el Rego | Carlos: API, OPA, frontend y mediciones; Anderson: Π\*, métricas, IA y documentos | Para que Π\* sea independiente de la política |
+
+## Uso de IA
+
+- **Como componente:** Isolation Forest analiza los registros de decisiones y genera alertas y recomendaciones. No interviene en el PEP ni cambia políticas; las decisiones de acceso son siempre de OPA.
+- **Como apoyo al desarrollo:** el equipo usó asistentes de IA generativa (Claude, entre otros) para escribir código, documentación y análisis. Los commits con apoyo llevan la línea `Co-Authored-By`. Las decisiones de diseño, la revisión de cada resultado y la sustentación son de los integrantes.

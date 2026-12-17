@@ -1,0 +1,132 @@
+{
+  "usuarios": [
+    {
+      "sub": "ana",
+      "roles": [
+        "cliente"
+      ],
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "beto",
+      "roles": [
+        "cliente"
+      ],
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "carla",
+      "roles": [
+        "soporte"
+      ],
+      "org": "norte",
+      "status": "activo"
+    },
+    {
+      "sub": "elena",
+      "roles": [
+        "soporte"
+      ],
+      "org": "sur",
+      "status": "activo"
+    },
+    {
+      "sub": "demo_suspendido",
+      "roles": [
+        "cliente"
+      ],
+      "org": "centro",
+      "status": "suspendido"
+    }
+  ],
+  "documentos": [
+    {
+      "id": 1,
+      "owner": "ana",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 2,
+      "owner": "beto",
+      "org": "norte",
+      "status": "borrador"
+    },
+    {
+      "id": 3,
+      "owner": "ana",
+      "org": "norte",
+      "status": "enviado"
+    },
+    {
+      "id": 4,
+      "owner": "ana",
+      "org": "norte",
+      "status": "cerrado"
+    },
+    {
+      "id": 5,
+      "owner": "demo_suspendido",
+      "org": "centro",
+      "status": "borrador"
+    }
+  ],
+  "cuentas": [
+    {
+      "id": 1,
+      "owner": "ana",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 2,
+      "owner": "beto",
+      "org": "norte",
+      "status": "activa"
+    },
+    {
+      "id": 3,
+      "owner": "ana",
+      "org": "norte",
+      "status": "cerrada"
+    }
+  ],
+  "movimientos": [
+    {
+      "id": 1,
+      "cuenta_id": 1
+    },
+    {
+      "id": 2,
+      "cuenta_id": 2
+    }
+  ],
+  "tickets": [
+    {
+      "sub": "carla",
+      "type": "documento",
+      "resource_id": 1,
+      "status": "abierto"
+    },
+    {
+      "sub": "carla",
+      "type": "documento",
+      "resource_id": 2,
+      "status": "cerrado"
+    },
+    {
+      "sub": "elena",
+      "type": "documento",
+      "resource_id": 1,
+      "status": "abierto"
+    },
+    {
+      "sub": "carla",
+      "type": "cuenta",
+      "resource_id": 1,
+      "status": "abierto"
+    }
+  ]
+}

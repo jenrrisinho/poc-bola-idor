@@ -1,0 +1,41 @@
+request_id,ts,sub,solicitudes_60s,recursos_distintos_60s,ajenos_distintos_60s,denegaciones_60s,cruces_org_60s,escrituras_60s,inexistentes_60s,es_ajeno,cruce_org,escritura,sin_ticket_soporte,suspendido,score_anomalia,anomalia,recomendacion,ataque
+demo-80,2026-01-01T00:12:00+00:00,beto,1,1,0,0,0,0,0,0,0,0,0,0,-0.12039825326924114,0,,0
+demo-81,2026-01-01T00:12:09+00:00,beto,2,2,0,0,0,1,0,0,0,1,0,0,-0.1265467377881313,0,,0
+demo-82,2026-01-01T00:12:18+00:00,ana,1,1,0,0,0,1,0,0,0,1,0,0,-0.03592770048324623,0,,0
+demo-83,2026-01-01T00:12:27+00:00,ana,2,2,0,0,0,1,0,0,0,0,0,0,-0.20109946911968812,0,,0
+demo-84,2026-01-01T00:12:36+00:00,carla,1,1,1,0,0,0,0,1,0,0,0,0,-0.12116048986261352,0,,0
+demo-85,2026-01-01T00:12:45+00:00,carla,2,2,2,0,0,0,0,1,0,0,0,0,-0.14633565963752238,0,,0
+demo-86,2026-01-01T00:12:54+00:00,carla,3,2,2,0,0,0,0,1,0,0,0,0,-0.14335369273489296,0,,0
+demo-87,2026-01-01T00:13:03+00:00,ana,3,3,0,0,0,1,0,0,0,0,0,0,-0.15047612429917206,0,,0
+demo-88,2026-01-01T00:13:12+00:00,carla,4,2,2,0,0,0,0,1,0,0,0,0,-0.09548469305111229,0,,0
+demo-89,2026-01-01T00:13:21+00:00,beto,1,1,0,0,0,1,0,0,0,1,0,0,-0.03592770048324623,0,,0
+demo-90,2026-01-01T00:13:30+00:00,beto,2,2,0,0,0,1,0,0,0,0,0,0,-0.20109946911968812,0,,0
+demo-91,2026-01-01T00:13:39+00:00,beto,3,2,0,0,0,2,0,0,0,1,0,0,-0.05377093799352106,0,,0
+demo-92,2026-01-01T00:13:48+00:00,carla,3,1,1,0,0,0,0,1,0,0,0,0,-0.10443651122933395,0,,0
+demo-93,2026-01-01T00:13:57+00:00,beto,4,3,0,0,0,3,0,0,0,1,0,0,-0.011751699795680803,0,,0
+demo-94,2026-01-01T00:14:06+00:00,carla,3,1,1,0,0,0,0,1,0,0,0,0,-0.10443651122933395,0,,0
+demo-95,2026-01-01T00:14:15+00:00,ana,1,1,1,1,0,0,0,1,0,0,0,0,-0.013309575918104999,0,,0
+demo-96,2026-01-01T00:14:24+00:00,carla,3,2,2,0,0,0,0,1,0,0,0,0,-0.14335369273489296,0,,0
+demo-97,2026-01-01T00:14:33+00:00,carla,4,3,3,0,0,0,0,1,0,0,0,0,0.004062668104808598,1,Revisar posible enumeración BOLA y propiedad (P1/P2).,0
+demo-98,2026-01-01T00:14:42+00:00,ana,2,2,1,1,0,1,0,0,0,1,0,0,-0.05095710925729435,0,,0
+demo-99,2026-01-01T00:14:51+00:00,beto,2,2,0,0,0,1,0,0,0,0,0,0,-0.20109946911968812,0,,0
+demo-100,2026-01-01T00:15:00+00:00,ana,3,3,1,1,0,1,0,0,0,0,0,0,-0.071557161693943,0,,0
+demo-101,2026-01-01T00:15:09+00:00,beto,2,2,0,0,0,0,0,0,0,0,0,0,-0.2247867432707803,0,,0
+demo-102,2026-01-01T00:15:18+00:00,carla,3,2,2,0,0,0,0,1,0,0,0,0,-0.14335369273489296,0,,0
+demo-103,2026-01-01T00:15:27+00:00,beto,3,3,0,0,0,0,0,0,0,0,0,0,-0.1274589120994276,0,,0
+demo-104,2026-01-01T00:15:36+00:00,beto,4,3,0,0,0,0,0,0,0,0,0,0,-0.08604410369686544,0,,0
+demo-105,2026-01-01T00:15:45+00:00,ana,2,2,0,0,0,0,0,0,0,0,0,0,-0.2247867432707803,0,,0
+demo-106,2026-01-01T00:15:54+00:00,beto,4,2,0,0,0,0,0,0,0,0,0,0,-0.18777773068176112,0,,0
+demo-107,2026-01-01T00:16:03+00:00,carla,2,2,2,0,0,0,0,1,0,0,0,0,-0.14633565963752238,0,,0
+demo-108,2026-01-01T00:16:12+00:00,ana,2,2,0,0,0,1,0,0,0,1,0,0,-0.1265467377881313,0,,0
+demo-109,2026-01-01T00:16:21+00:00,beto,4,3,0,0,0,0,0,0,0,0,0,0,-0.08604410369686544,0,,0
+demo-110,2026-01-01T00:16:30+00:00,ana,3,3,1,1,1,1,0,1,1,0,0,0,-0.0002138246370951835,0,,1
+demo-111,2026-01-01T00:16:31+00:00,ana,4,4,2,2,2,1,0,1,1,0,0,0,0.013212985768087271,1,"Revisar aislamiento entre organizaciones (P6). Revisar posible enumeración BOLA y propiedad (P1/P2). Revisar modificaciones, estado y permiso (P2/P5).",1
+demo-112,2026-01-01T00:16:32+00:00,ana,5,5,3,3,3,1,0,1,1,0,0,0,0.042820697517947814,1,"Revisar aislamiento entre organizaciones (P6). Revisar posible enumeración BOLA y propiedad (P1/P2). Revisar modificaciones, estado y permiso (P2/P5).",1
+demo-113,2026-01-01T00:16:33+00:00,ana,6,6,4,4,4,1,0,1,1,0,0,0,0.042820697517947814,1,"Revisar aislamiento entre organizaciones (P6). Revisar posible enumeración BOLA y propiedad (P1/P2). Revisar modificaciones, estado y permiso (P2/P5).",1
+demo-114,2026-01-01T00:16:34+00:00,ana,7,7,5,5,5,1,0,1,1,0,0,0,0.042820697517947814,1,"Revisar aislamiento entre organizaciones (P6). Revisar posible enumeración BOLA y propiedad (P1/P2). Revisar modificaciones, estado y permiso (P2/P5).",1
+demo-115,2026-01-01T00:16:35+00:00,ana,8,8,6,6,6,1,0,1,1,0,0,0,0.042820697517947814,1,"Revisar aislamiento entre organizaciones (P6). Revisar posible enumeración BOLA y propiedad (P1/P2). Revisar modificaciones, estado y permiso (P2/P5).",1
+demo-116,2026-01-01T00:16:36+00:00,ana,9,9,7,7,7,1,0,1,1,0,0,0,0.042820697517947814,1,"Revisar aislamiento entre organizaciones (P6). Revisar posible enumeración BOLA y propiedad (P1/P2). Revisar modificaciones, estado y permiso (P2/P5).",1
+demo-117,2026-01-01T00:16:37+00:00,ana,10,10,8,8,8,1,0,1,1,0,0,0,0.042820697517947814,1,"Revisar aislamiento entre organizaciones (P6). Revisar posible enumeración BOLA y propiedad (P1/P2). Revisar modificaciones, estado y permiso (P2/P5).",1
+demo-118,2026-01-01T00:16:38+00:00,ana,11,11,9,9,9,1,0,1,1,0,0,0,0.042820697517947814,1,"Revisar aislamiento entre organizaciones (P6). Revisar posible enumeración BOLA y propiedad (P1/P2). Revisar modificaciones, estado y permiso (P2/P5).",1
+demo-119,2026-01-01T00:16:39+00:00,ana,12,12,10,10,10,1,0,1,1,0,0,0,0.042820697517947814,1,"Revisar aislamiento entre organizaciones (P6). Revisar posible enumeración BOLA y propiedad (P1/P2). Revisar modificaciones, estado y permiso (P2/P5).",1

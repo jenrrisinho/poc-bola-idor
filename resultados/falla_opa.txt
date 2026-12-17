@@ -1,0 +1,12 @@
+Prueba de falla segura (L4), modo hybrid, 2026-12-17T05:38:43Z
+OPA arriba ana    GET    /documentos/1  -> 200 (esperado 200)
+OPA arriba diego  GET    /documentos/1  -> 404 (esperado 404)
+OPA caído ana    GET    /documentos/1  -> 503 (esperado 503)
+OPA caído ana    PATCH  /documentos/1  -> 503 (esperado 503)
+OPA caído diego  GET    /documentos/1  -> 503 (esperado 503)
+OPA vuelve ana    GET    /documentos/1  -> 200 (esperado 200)
+OPA vuelve diego  GET    /documentos/1  -> 404 (esperado 404)
+Registros de la caída (logs/hybrid.jsonl, últimas decisiones con 503):
+  sub=ana reasons=["error_pdp"] http=503
+  sub=ana reasons=["error_pdp"] http=503
+  sub=diego reasons=["error_pdp"] http=503

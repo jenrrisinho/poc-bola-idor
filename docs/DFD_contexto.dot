@@ -1,0 +1,8 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",fontname="DejaVu Sans",ranksep=.62,nodesep=.35]; node [shape=box,style="rounded,filled",fillcolor="#EDF4FA",fontname="DejaVu Sans",fontsize=12]; edge [fontname="DejaVu Sans",fontsize=10];
+ u [label="E1 Cliente / soporte"];
+ p [label="P0 Plataforma financiera\nAutorización contextual",shape=ellipse];
+ a [label="E2 Revisor humano"];
+ u -> p [dir=both,label="Solicitud + JWT /\nrespuesta y datos autorizados"];
+ p -> a [label="Alertas y evidencia experimental"];
+}

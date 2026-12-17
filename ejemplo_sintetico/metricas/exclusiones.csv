@@ -1,0 +1,10 @@
+modo,grupo,obtenido,cantidad
+none,id_inexistente,404,1
+none,muestra,405,1
+none,token_invalido_alterado,401,1
+rbac,id_inexistente,404,1
+rbac,muestra,405,1
+rbac,token_invalido_alterado,401,1
+hybrid,id_inexistente,404,1
+hybrid,muestra,405,1
+hybrid,token_invalido_alterado,401,1

@@ -1,0 +1,36 @@
+{
+  "origen": "SINTÉTICO — NO EVIDENCIA",
+  "modo": "hybrid",
+  "entrenamiento": 80,
+  "evaluacion": 40,
+  "alertas": 10,
+  "contamination": 0.05,
+  "ventana_s": 60,
+  "features": [
+    "solicitudes_60s",
+    "recursos_distintos_60s",
+    "ajenos_distintos_60s",
+    "denegaciones_60s",
+    "cruces_org_60s",
+    "escrituras_60s",
+    "inexistentes_60s",
+    "es_ajeno",
+    "cruce_org",
+    "escritura",
+    "sin_ticket_soporte",
+    "suspendido"
+  ],
+  "semilla": 42,
+  "train_sha256": "29c9c74a47877708622d80470585ff92572dae6259d62d77014ecec94ada8b0a",
+  "test_sha256": "d2c08866360afebe6b22be6551950ad742d31978bda989da9c541c5ab8e75153",
+  "evaluacion_etiquetada": {
+    "TP": 9,
+    "FP": 1,
+    "TN": 29,
+    "FN": 1,
+    "precision": 0.9,
+    "recall": 0.9,
+    "F1": 0.9,
+    "FPR": 0.03333333333333333
+  }
+}

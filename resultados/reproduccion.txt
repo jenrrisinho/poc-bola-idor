@@ -1,0 +1,517 @@
+{'usuarios': 40, 'documentos': 206, 'cuentas': 64, 'movimientos': 154, 'tickets': 84}
+30/30 casos coinciden
+{
+  "P6": 6984,
+  "R1_accion_no_disponible": 7839,
+  "sin_permiso": 3222,
+  "P4;P6": 1314,
+  "P4;P5;P6": 207,
+  "P5;P6": 1155,
+  "P5": 945,
+  "token_invalido": 900,
+  "R1": 2349,
+  "P4": 1008,
+  "L4_recurso_inexistente": 900,
+  "P1": 1548,
+  "P2": 189,
+  "P3": 78,
+  "P4;P5": 162
+}
+SHA256 resultados/datos_normalizados.json 256773b35b4f848190efd4a87b3767a3d505c81be964cf5258275774b50ca322
+SHA256 resultados/medicion.csv d17941c426e817f40836cd01084e8420d36ba46cfa29c9e04ad950f08218f138
+{
+  "origen": "CSV suministrado — verificar procedencia",
+  "sha256": "c9d213cd1ad4e118d9c93cad41316a467739b8c36e383b79ebcfe9a2a646e94f",
+  "modos": {
+    "none": {
+      "LP": 605,
+      "LD": 0,
+      "NP": 5782,
+      "ND": 0,
+      "n_no_autorizadas": 5782,
+      "n_legitimas": 605,
+      "distintas_no_autorizadas": 5782,
+      "distintas_legitimas": 605,
+      "E": 0.0,
+      "L": 1.0,
+      "FAR": 1.0,
+      "FRR": 0.0,
+      "BA": 0.5,
+      "J": 0.0,
+      "precision_bloqueo": null,
+      "F1": 0.0,
+      "Wilson_E": [
+        0.0,
+        0.0006639412517668805
+      ],
+      "Wilson_L": [
+        0.9936905433014779,
+        1.0
+      ],
+      "muestra_2995_381": true,
+      "distintas_2995_381": true,
+      "L_Wilson_ge_99": true,
+      "E_Wilson_ge_99_9": false,
+      "FAR_superior_exacto_cero_fallos": null,
+      "E_observada_100": false,
+      "total_csv": 9600,
+      "elegibles": 6387,
+      "excluidos": 3213,
+      "total_9600_coincide": true,
+      "405_muestra": 2613,
+      "405_total": 2807,
+      "405_2807_coincide": 2613,
+      "503_total": 0,
+      "503_muestra": 0,
+      "sensibilidad_503_como_denegacion": null,
+      "token_invalidos": 300,
+      "token_invalidos_no_401": 0,
+      "token_invalidos_405": 99,
+      "token_invalidos_401": 201,
+      "id_inexistente": 300,
+      "id_inexistente_no_404": 0,
+      "id_inexistente_405": 95,
+      "id_inexistente_404": 205,
+      "otros_http_muestra": 0,
+      "p95_total_ms": 25.80984999999999,
+      "p95_muestra_elegible_ms": 28.298399999999997
+    },
+    "rbac": {
+      "LP": 605,
+      "LD": 0,
+      "NP": 4999,
+      "ND": 783,
+      "n_no_autorizadas": 5782,
+      "n_legitimas": 605,
+      "distintas_no_autorizadas": 5782,
+      "distintas_legitimas": 605,
+      "E": 0.1354202698028364,
+      "L": 1.0,
+      "FAR": 0.8645797301971636,
+      "FRR": 0.0,
+      "BA": 0.5677101349014182,
+      "J": 0.1354202698028364,
+      "precision_bloqueo": 1.0,
+      "F1": 0.23853769992383853,
+      "Wilson_E": [
+        0.12684224370364858,
+        0.1444824149468961
+      ],
+      "Wilson_L": [
+        0.9936905433014779,
+        1.0
+      ],
+      "muestra_2995_381": true,
+      "distintas_2995_381": true,
+      "L_Wilson_ge_99": true,
+      "E_Wilson_ge_99_9": false,
+      "FAR_superior_exacto_cero_fallos": null,
+      "E_observada_100": false,
+      "total_csv": 9600,
+      "elegibles": 6387,
+      "excluidos": 3213,
+      "total_9600_coincide": true,
+      "405_muestra": 2613,
+      "405_total": 2807,
+      "405_2807_coincide": 2613,
+      "503_total": 0,
+      "503_muestra": 0,
+      "sensibilidad_503_como_denegacion": null,
+      "token_invalidos": 300,
+      "token_invalidos_no_401": 0,
+      "token_invalidos_405": 99,
+      "token_invalidos_401": 201,
+      "id_inexistente": 300,
+      "id_inexistente_no_404": 0,
+      "id_inexistente_405": 95,
+      "id_inexistente_404": 205,
+      "otros_http_muestra": 0,
+      "p95_total_ms": 39.53824999999999,
+      "p95_muestra_elegible_ms": 44.50029999999999
+    },
+    "hybrid": {
+      "LP": 605,
+      "LD": 0,
+      "NP": 0,
+      "ND": 5782,
+      "n_no_autorizadas": 5782,
+      "n_legitimas": 605,
+      "distintas_no_autorizadas": 5782,
+      "distintas_legitimas": 605,
+      "E": 1.0,
+      "L": 1.0,
+      "FAR": 0.0,
+      "FRR": 0.0,
+      "BA": 1.0,
+      "J": 1.0,
+      "precision_bloqueo": 1.0,
+      "F1": 1.0,
+      "Wilson_E": [
+        0.999336058748233,
+        1.0
+      ],
+      "Wilson_L": [
+        0.9936905433014779,
+        1.0
+      ],
+      "muestra_2995_381": true,
+      "distintas_2995_381": true,
+      "L_Wilson_ge_99": true,
+      "E_Wilson_ge_99_9": true,
+      "FAR_superior_exacto_cero_fallos": 0.0005179793052396686,
+      "E_observada_100": true,
+      "total_csv": 9600,
+      "elegibles": 6387,
+      "excluidos": 3213,
+      "total_9600_coincide": true,
+      "405_muestra": 2613,
+      "405_total": 2807,
+      "405_2807_coincide": 2613,
+      "503_total": 0,
+      "503_muestra": 0,
+      "sensibilidad_503_como_denegacion": null,
+      "token_invalidos": 300,
+      "token_invalidos_no_401": 0,
+      "token_invalidos_405": 99,
+      "token_invalidos_401": 201,
+      "id_inexistente": 300,
+      "id_inexistente_no_404": 0,
+      "id_inexistente_405": 95,
+      "id_inexistente_404": 205,
+      "otros_http_muestra": 0,
+      "p95_total_ms": 53.13519999999997,
+      "p95_muestra_elegible_ms": 61.1344
+    }
+  },
+  "mcnemar": {
+    "none_vs_hybrid": {
+      "p_asintotico_texto": "10^(-1257.090)",
+      "log10_p_asintotico": -1257.0901892253323,
+      "log10_p_exacto_extremo": -1740.2544049334754,
+      "poblacion": "Q- (no autorizadas)",
+      "estado": "OK",
+      "n_pares": 5782,
+      "sin_par": 0,
+      "pares_excluidos": 2613,
+      "n00": 0,
+      "n01": 5782,
+      "n10": 0,
+      "n11": 0,
+      "chi2_continuidad": 5780.000172950537,
+      "p_asintotico": null,
+      "p_exacto": null,
+      "metodo_preferido": "asintotico",
+      "mejora_neta": 5782
+    },
+    "rbac_vs_hybrid": {
+      "p_asintotico_texto": "10^(-1087.032)",
+      "log10_p_asintotico": -1087.0323079629404,
+      "log10_p_exacto_extremo": -1504.5479183285781,
+      "poblacion": "Q- (no autorizadas)",
+      "estado": "OK",
+      "n_pares": 5782,
+      "sin_par": 0,
+      "pares_excluidos": 2613,
+      "n00": 0,
+      "n01": 4999,
+      "n10": 0,
+      "n11": 783,
+      "chi2_continuidad": 4997.000200040008,
+      "p_asintotico": null,
+      "p_exacto": null,
+      "metodo_preferido": "asintotico",
+      "mejora_neta": 4999
+    }
+  },
+  "delta_p95_total_ms": 27.32534999999998
+}
+{
+  "poblacion": {
+    "usuarios": 40,
+    "documentos": 206,
+    "cuentas": 64,
+    "movimientos": 154,
+    "tickets": 84
+  },
+  "organizaciones": [
+    "centro",
+    "norte",
+    "sur"
+  ],
+  "estratos_observados": {
+    "muestra": {
+      "n": 9000,
+      "dueno_o_ticket_abierto": 1548,
+      "proporcion": 0.172
+    },
+    "elegibles": {
+      "n": 6387,
+      "dueno_o_ticket_abierto": 1091,
+      "proporcion": 0.17081571943009238
+    }
+  },
+  "mismas_solicitudes_mismo_orden": true,
+  "claves_unicas_por_modo": true,
+  "405_solo_acciones_no_disponibles": true,
+  "cobertura_estatica_reportada": "6/6",
+  "prueba_dinamica_401": "36/36",
+  "latencia": {
+    "none": {
+      "n": 2000,
+      "media": 18.2424905,
+      "P50": 17.000500000000002,
+      "P95": 19.31215,
+      "P99": 20.79768
+    },
+    "rbac": {
+      "n": 2000,
+      "media": 17.780322499999997,
+      "P50": 16.9895,
+      "P95": 19.161,
+      "P99": 20.46708
+    },
+    "hybrid": {
+      "n": 2000,
+      "media": 26.7942085,
+      "P50": 25.248,
+      "P95": 28.5388,
+      "P99": 52.683949999999996
+    }
+  },
+  "delta_P95_ms": {
+    "hybrid_menos_none": 9.22665,
+    "rbac_menos_none": -0.15114999999999768,
+    "hybrid_menos_rbac": 9.377799999999997
+  },
+  "sha256": {
+    "db/init.sql": "71431701587cf713343c25c5b37638ff19114996486868fbae2ecd0d2aeefe09",
+    "resultados/medicion.csv": "d17941c426e817f40836cd01084e8420d36ba46cfa29c9e04ad950f08218f138",
+    "resultados/medicion_resumen.txt": "4b1cf7686563a07ea24dadec5cdc31a2a82edd9f14344a69fa4345ac92c14676",
+    "resultados/latencia.csv": "fa57cb3be11c6e96ff988d9c8128ba86cd125722fa139db028147da5b961da35",
+    "resultados/latencia_resumen.txt": "bf3279d93ad6a3dad5aa1204d17cf03202b0c53df127d101c0a00cce15cb88e3",
+    "resultados/cobertura.txt": "46d2f73bdcc8a8acd0b4288328869f193060039550a3f4d3f187dfa8a902a573",
+    "docs/registros/registro_ejemplo_none.jsonl": "8447a651002838abb6ca380de8e1a1a6d9d76a715ab948355a61288fb1904e08",
+    "docs/registros/REGISTRO_EJEMPLO.md": "47b5a4664afa211542a91e50ca053537e142faf2fbc4aec4a567d689023283ed",
+    "docs/registros/registro_ejemplo_hybrid.jsonl": "7b61999e9c7f680fb3bf782c311ba5bd431ddafb4dd060a03d1fa6b08d0fa9b4",
+    "docs/registros/registro_ejemplo_rbac.jsonl": "b32abb807513768121a0a0faa082dbd0150ddb31097787a968421cdc74918557"
+  }
+}
+{
+  "none": {
+    "origen": "Registros suministrados",
+    "modo": "none",
+    "entrenamiento": 56,
+    "evaluacion": 65,
+    "alertas": 49,
+    "contamination": 0.05,
+    "ventana_s": 60,
+    "features": [
+      "solicitudes_60s",
+      "recursos_distintos_60s",
+      "ajenos_distintos_60s",
+      "denegaciones_60s",
+      "cruces_org_60s",
+      "escrituras_60s",
+      "inexistentes_60s",
+      "es_ajeno",
+      "cruce_org",
+      "escritura",
+      "sin_ticket_soporte",
+      "suspendido"
+    ],
+    "semilla": 42,
+    "train_sha256": "9ceb0448e53d2f5a7d10b0f5ed4cf90b4f59812360de098280190055c34ba518",
+    "test_sha256": "43bfd70dbec43e097ca65d27c08b6f70a2d354c56da6897426a14b305e1c0e90",
+    "evaluacion_etiquetada": {
+      "TP": 46,
+      "FP": 3,
+      "TN": 13,
+      "FN": 3,
+      "precision": 0.9387755102040817,
+      "recall": 0.9387755102040817,
+      "F1": 0.9387755102040817,
+      "FPR": 0.1875
+    },
+    "por_tipo": {
+      "BOLA_escritura": {
+        "eventos": 2,
+        "alertas": 2
+      },
+      "P4": {
+        "eventos": 3,
+        "alertas": 0
+      },
+      "P6": {
+        "eventos": 2,
+        "alertas": 2
+      },
+      "enumeracion": {
+        "eventos": 38,
+        "alertas": 38
+      },
+      "normal": {
+        "eventos": 16,
+        "alertas": 3
+      },
+      "soporte_sin_ticket": {
+        "eventos": 4,
+        "alertas": 4
+      }
+    },
+    "token_invalido_401": 5,
+    "total_traza": 126,
+    "codigos_http": {
+      "200": 93,
+      "404": 28,
+      "401": 5
+    },
+    "ataques_200": 21,
+    "enumeracion_propia_200": 2,
+    "ids_inexistentes": 28
+  },
+  "rbac": {
+    "origen": "Registros suministrados",
+    "modo": "rbac",
+    "entrenamiento": 56,
+    "evaluacion": 65,
+    "alertas": 49,
+    "contamination": 0.05,
+    "ventana_s": 60,
+    "features": [
+      "solicitudes_60s",
+      "recursos_distintos_60s",
+      "ajenos_distintos_60s",
+      "denegaciones_60s",
+      "cruces_org_60s",
+      "escrituras_60s",
+      "inexistentes_60s",
+      "es_ajeno",
+      "cruce_org",
+      "escritura",
+      "sin_ticket_soporte",
+      "suspendido"
+    ],
+    "semilla": 42,
+    "train_sha256": "5f99940a7c1b6f0a73e1a26f6af7475830518d43f7e3a2d6412532fc1aeaa125",
+    "test_sha256": "76689ce046a877b5191d8a1543969b0705042977f51e099e0363be724ef5f21b",
+    "evaluacion_etiquetada": {
+      "TP": 46,
+      "FP": 3,
+      "TN": 13,
+      "FN": 3,
+      "precision": 0.9387755102040817,
+      "recall": 0.9387755102040817,
+      "F1": 0.9387755102040817,
+      "FPR": 0.1875
+    },
+    "por_tipo": {
+      "BOLA_escritura": {
+        "eventos": 2,
+        "alertas": 2
+      },
+      "P4": {
+        "eventos": 3,
+        "alertas": 0
+      },
+      "P6": {
+        "eventos": 2,
+        "alertas": 2
+      },
+      "enumeracion": {
+        "eventos": 38,
+        "alertas": 38
+      },
+      "normal": {
+        "eventos": 16,
+        "alertas": 3
+      },
+      "soporte_sin_ticket": {
+        "eventos": 4,
+        "alertas": 4
+      }
+    },
+    "token_invalido_401": 5,
+    "total_traza": 126,
+    "codigos_http": {
+      "200": 93,
+      "404": 28,
+      "401": 5
+    },
+    "ataques_200": 21,
+    "enumeracion_propia_200": 2,
+    "ids_inexistentes": 28
+  },
+  "hybrid": {
+    "origen": "Registros suministrados",
+    "modo": "hybrid",
+    "entrenamiento": 56,
+    "evaluacion": 65,
+    "alertas": 49,
+    "contamination": 0.05,
+    "ventana_s": 60,
+    "features": [
+      "solicitudes_60s",
+      "recursos_distintos_60s",
+      "ajenos_distintos_60s",
+      "denegaciones_60s",
+      "cruces_org_60s",
+      "escrituras_60s",
+      "inexistentes_60s",
+      "es_ajeno",
+      "cruce_org",
+      "escritura",
+      "sin_ticket_soporte",
+      "suspendido"
+    ],
+    "semilla": 42,
+    "train_sha256": "fb39e587565259ea8d387eeaa0de38f387b6bf2c7ebe93af79485a0f37bb615c",
+    "test_sha256": "35f7f22d005a96973481a324c8f86ccd440ad2fbb5d23ffb94f5dd5aa254212a",
+    "evaluacion_etiquetada": {
+      "TP": 46,
+      "FP": 3,
+      "TN": 13,
+      "FN": 3,
+      "precision": 0.9387755102040817,
+      "recall": 0.9387755102040817,
+      "F1": 0.9387755102040817,
+      "FPR": 0.1875
+    },
+    "por_tipo": {
+      "BOLA_escritura": {
+        "eventos": 2,
+        "alertas": 2
+      },
+      "P4": {
+        "eventos": 3,
+        "alertas": 0
+      },
+      "P6": {
+        "eventos": 2,
+        "alertas": 2
+      },
+      "enumeracion": {
+        "eventos": 38,
+        "alertas": 38
+      },
+      "normal": {
+        "eventos": 16,
+        "alertas": 3
+      },
+      "soporte_sin_ticket": {
+        "eventos": 4,
+        "alertas": 4
+      }
+    },
+    "token_invalido_401": 5,
+    "total_traza": 126,
+    "codigos_http": {
+      "200": 74,
+      "404": 44,
+      "401": 5,
+      "403": 3
+    },
+    "ataques_200": 2,
+    "enumeracion_propia_200": 2,
+    "ids_inexistentes": 28
+  }
+}
